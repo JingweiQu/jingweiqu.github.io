@@ -152,7 +152,7 @@ def home():
         f'近年来，在 TVCG、IEEE VIS、IJCAI 等国际期刊与会议发表{pub_link}，其中第一作者或通讯作者论文 {first_or_corr} 篇，CCF A、B 类论文 {ranked} 篇。'
         f'获授权中国发明专利 {grants} 项，担任 <a href="#service">TPAMI、TVCG、PR</a> 等期刊审稿人。</p>',
         f'<p>Jingwei Qu is an associate professor in the College of Computer and Information Science at Southwest University, China. He joined the university in July 2022. '
-        f'He earned his B.S. in Computer Science and Technology in 2014 and his Ph.D. in Computer Applications in 2022, both from {pku}. His doctoral advisor was Professor {tang}. '
+        f'He earned his B.S. in Computer Science and Technology in 2014 and his Ph.D. in Computer Application Technology in 2022, both from {pku}. His doctoral advisor was Professor {tang}. '
         f'From September 2018 to September 2019, he pursued government-sponsored joint doctoral training in the {dept} at {temple}, where he worked with Professor {ling}. '
         f'He has published {pub_link} in venues including TVCG, IEEE VIS and IJCAI. He is first or corresponding author on {first_or_corr} of them, and {ranked} are in CCF A or B venues. '
         f'He holds {"three" if grants==3 else grants} Chinese invention patents and reviews for <a href="#service">TPAMI, TVCG and PR</a>.</p>')
