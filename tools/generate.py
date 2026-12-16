@@ -161,11 +161,14 @@ def home():
     <section id="biography">{heading(t('个人简介','Biography'))}{bio}
     <h3>{t('研究方向','Research Interests')}</h3><div class="areas">{areas}</div></section>
     <section id="news">{heading(t('最新动态','Latest News'))}<ul class="news">{news()}</ul></section></div>'''
+    students_link=f'<a href="{dest("student")}#current">{t("组内在读研究生","our current graduate students")}</a>'
     invite=t(
         f'欢迎对科研有热情、愿意持续投入的研究生和本科生加入{lab_link}。'
-        '组内已有多名研究生和本科生在国际期刊和会议上发表了高质量论文。扎实的科研训练和出色的研究成果，有助于研究生争取理想的实习和工作机会，也能为本科生进一步深造打下基础。欢迎来信介绍你的研究兴趣。',
+        '组内已有多名研究生和本科生在国际期刊和会议上发表了高质量论文。扎实的科研训练和出色的研究成果，有助于研究生争取理想的实习和工作机会，也能为本科生进一步深造打下基础。'
+        f'如果你有意加入，欢迎来信介绍自己的研究兴趣。你也可以直接联系{students_link}，了解他们的研究课题和日常科研生活。',
         f'Graduate and undergraduate students with a passion for research are welcome to join the {lab_link}. '
-        'Students at both levels have published their work in leading journals and at international conferences. Research experience and strong publications can help graduate students find rewarding internships and jobs, and help undergraduates prepare for graduate study. Please email me about your research interests if you would like to join us.')
+        'Students at both levels have published their work in leading journals and at international conferences. Research experience and strong publications can help graduate students find rewarding internships and jobs, and help undergraduates prepare for graduate study. '
+        f'If you’d like to join us, please email me about your research interests. You can also contact {students_link} to ask about their projects and day-to-day life in the lab.')
     join=f"""<section class="wrap join" id="join"><div><h2>{t('招生信息','Join Our Group')}</h2>{email()}</div><p>{invite}</p></section>"""
     picks=''.join(project_card(k) for k in ['RMCD','LPCE','LPGT'])
     featured=f'''<section class="wrap highlights" id="highlights"><div class="titlebar">{heading(t('研究精选','Research Highlights'))}{link('project',t('全部论文详解','All research highlights'))}</div><div class="cards">{picks}</div></section>'''
