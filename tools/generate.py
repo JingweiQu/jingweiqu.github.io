@@ -365,7 +365,8 @@ def students():
         people=''
         for a in arr:
             mail=email(a['email']) if a.get('email') else ''
-            people+=f'<li><span>{field(a)}</span>{mail}</li>'
+            area=a.get('areaZh' if ZH else 'areaEn', '')
+            people+=f'<li><b>{esc(field(a))}</b><span class="topic">{esc(area)}</span>{mail}</li>'
         c+=f'<div class="cohort"><h3>{t(year+" 级",year+" cohort")}</h3><ul class="people">{people}</ul></div>'
     out=panel('current',t('在读研究生','Current Graduate Students'),c)
     c=''
