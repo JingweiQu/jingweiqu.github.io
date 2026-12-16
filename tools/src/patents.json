@@ -1,0 +1,39 @@
+[
+  {
+    "granted": false,
+    "no": "202610773942.6",
+    "date": "2026-06-01",
+    "review": "2026-08-28",
+    "zh": "基于图神经网络与扩散模型的文本注记布局生成方法",
+    "en": "Text Label Layout Generation Using Graph Neural Networks and Diffusion Models",
+    "authorsZh": "瞿经纬、吴进奥",
+    "authorsEn": "Jingwei Qu, Jin’ao Wu"
+  },
+  {
+    "granted": true,
+    "no": "ZL202110516741.5",
+    "date": "2023-10-20",
+    "zh": "一种基于深度语义对齐网络模型的图像匹配方法",
+    "en": "Image Matching Using a Deep Semantic Alignment Network",
+    "authorsZh": "吕肖庆、瞿经纬、王天乐",
+    "authorsEn": "Xiaoqing Lyu, Jingwei Qu, Tianle Wang"
+  },
+  {
+    "granted": true,
+    "no": "ZL202110945138.9",
+    "date": "2023-09-15",
+    "zh": "图像匹配方法、装置、设备及可读存储介质",
+    "en": "Image Matching Method, Apparatus, Equipment and Readable Storage Medium",
+    "authorsZh": "瞿经纬、吕肖庆、贾瑞琪",
+    "authorsEn": "Jingwei Qu, Xiaoqing Lyu, Ruiqi Jia"
+  },
+  {
+    "granted": true,
+    "no": "ZL202110377912.0",
+    "date": "2022-08-05",
+    "zh": "一种基于超图的药物-靶标-疾病相互作用预测方法",
+    "en": "Predicting Drug–Target–Disease Interactions Using Hypergraphs",
+    "authorsZh": "吕肖庆、王蓓、瞿经纬",
+    "authorsEn": "Xiaoqing Lyu, Bei Wang, Jingwei Qu"
+  }
+]

@@ -1,0 +1,1005 @@
+{
+  "RMCD": {
+    "title": "Relation-Aware Graph Learning with Mixture-of-Experts Prediction for Cognitive Diagnosis",
+    "thumb": "assets/thumb/RMCD.webp",
+    "cover": "project/RMCD/image/introduction.jpg",
+    "meta": {
+      "zh": [
+        "<a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">瞿经纬</a><sup>1</sup> 张铭泽<sup>1</sup> 张平顺<sup>1</sup> 陶丽<sup>1</sup> 王英<sup>1</sup> 杨照芳<sup>1</sup> <a href=\"https://en.westlake.edu.cn/faculty/haibin-ling.html\" target=\"_blank\" rel=\"noopener\">凌海滨</a><sup>2</sup>",
+        "<sup>1</sup>西南大学 <sup>2</sup>西湖大学"
+      ],
+      "en": [
+        "<a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">Jingwei Qu</a><sup>1</sup> Mingze Zhang<sup>1</sup> Pingshun Zhang<sup>1</sup> Li Tao<sup>1</sup> Ying Wang<sup>1</sup> Zhaofang Yang<sup>1</sup> <a href=\"https://en.westlake.edu.cn/faculty/haibin-ling.html\" target=\"_blank\" rel=\"noopener\">Haibin Ling</a><sup>2</sup>",
+        "<sup>1</sup>Southwest University <sup>2</sup>Westlake University"
+      ]
+    },
+    "links": {
+      "PDF": "publication/IJCAI-2026.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/RMCD"
+    },
+    "elements": [
+      {
+        "type": "heading",
+        "en": "Abstract",
+        "zh": "摘要"
+      },
+      {
+        "type": "text",
+        "en": "Cognitive diagnosis aims to infer students’ concept-level mastery from their exercise response logs and exercise-concept associations. Fully leveraging holistic heterogeneous relations and modeling the substantial variations in student mastery and exercise difficulty remain challenging, especially when prediction relies on a single predictor. To address these challenges, we propose RMCD, a unified cognitive diagnosis model that integrates relation-aware graph learning with Mixture-of-Experts (MoE) prediction. RMCD constructs a heterogeneous relational graph over students, exercises, and concepts with multiple relation types, and employs a relation-aware graph encoder that learns node and edge representations simultaneously. The encoder further derives relation-strength vectors from student-concept and exercise-concept edges to differentiate relation effects and refine node representations, enabling effective relation learning. On top of the learned representations, RMCD introduces an MoE-based prediction head that adaptively combines multiple expert predictors conditioned on the three-entity representations, thereby capturing diverse mastery-difficulty discrepancies and alleviating the limitation of a unified predictor. Extensive experiments on benchmark datasets demonstrate that RMCD consistently outperforms state-of-the-art cognitive diagnosis methods.",
+        "zh": "认知诊断旨在根据学生的习题作答记录及习题与知识点的关联，推断学生对各知识点的掌握程度。如何充分利用各类实体间的异质关系，并刻画学生掌握程度和习题难度的显著差异，仍是具有挑战性的问题，尤其是在仅使用单一预测器时。为此，我们提出了将关系感知图学习与混合专家（MoE）预测相结合的统一认知诊断模型 RMCD。该模型以学生、习题和知识点为节点，构建包含多种关系的异质图，并通过关系感知图编码器同时学习节点和边的表征。编码器进一步从学生与知识点、习题与知识点之间的边提取关系强度向量，区分不同关系的影响，并据此细化节点表征，从而有效学习实体间的关系。在此基础上，RMCD 引入混合专家预测头，根据三类实体的表征自适应地组合多个专家预测器，刻画学生掌握程度与习题难度之间的多种差异，缓解单一预测器的局限。多个基准数据集上的大量实验表明，RMCD 的表现稳定优于现有先进认知诊断方法。"
+      },
+      {
+        "type": "heading",
+        "en": "Conceptual illustration of RMCD",
+        "zh": "RMCD 原理示意图"
+      },
+      {
+        "type": "image",
+        "file": "project/RMCD/image/introduction.jpg",
+        "width": "80%",
+        "size": [
+          2252,
+          1310
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Architecture of RMCD",
+        "zh": "RMCD 模型架构"
+      },
+      {
+        "type": "image",
+        "file": "project/RMCD/image/architecture.jpg",
+        "width": "100%",
+        "size": [
+          6683,
+          3399
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Quantitative Results",
+        "zh": "定量结果"
+      },
+      {
+        "type": "image",
+        "file": "project/RMCD/image/quantitative.png",
+        "width": "100%",
+        "size": [
+          2114,
+          438
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Comparison of cognitive diagnosis performance on the ASSIST17, ASSIST09, and Junyi datasets. All metrics are reported in %; lower RMSE and higher ACC/AUC are better. Numbers in bold indicate the best performance.",
+        "zh": "各方法在 ASSIST17、ASSIST09 和 Junyi 数据集上的认知诊断性能对比。所有指标均以百分比表示。RMSE 越低越好，ACC 和 AUC 越高越好。粗体数字表示最优结果。"
+      },
+      {
+        "type": "heading",
+        "en": "Ablation Study",
+        "zh": "消融实验"
+      },
+      {
+        "type": "image",
+        "file": "project/RMCD/image/metrics_3x3.jpg",
+        "width": "70%",
+        "size": [
+          1542,
+          828
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Ablation study of the MoE head and the regularizer ℒ<sub>r</sub>.",
+        "zh": "混合专家预测头与正则项 ℒ<sub>r</sub> 的消融实验。"
+      },
+      {
+        "type": "image",
+        "file": "project/RMCD/image/ablation1.png",
+        "width": "60%",
+        "size": [
+          902,
+          220
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Ablation study of the relation-aware graph encoder depth on ASSIST17 (w/o MoE).",
+        "zh": "在 ASSIST17 上分析关系感知图编码器深度的影响，实验中未使用混合专家预测头。"
+      },
+      {
+        "type": "image",
+        "file": "project/RMCD/image/ablation2.png",
+        "width": "60%",
+        "size": [
+          956,
+          426
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Ablation study of the sub-layer roles on ASSIST17.",
+        "zh": "在 ASSIST17 上分析各子层的作用。"
+      },
+      {
+        "type": "image",
+        "file": "project/RMCD/image/ablation3.png",
+        "width": "60%",
+        "size": [
+          994,
+          344
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Ablation study of the sub-layer order on ASSIST17.",
+        "zh": "在 ASSIST17 上分析子层排列顺序的影响。"
+      },
+      {
+        "type": "image",
+        "file": "project/RMCD/image/ablation4.png",
+        "width": "60%",
+        "size": [
+          992,
+          386
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Ablation study of the gating input on ASSIST17.",
+        "zh": "在 ASSIST17 上分析门控输入的影响。"
+      },
+      {
+        "type": "image",
+        "file": "project/RMCD/image/auc_three_subplots.jpg",
+        "width": "100%",
+        "size": [
+          4146,
+          1111
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Ablation study of the key hyperparameters <i>n</i><sub>l</sub>, λ, and <i>n</i><sub>e</sub>.",
+        "zh": "关键超参数 n<sub>l</sub>、λ 和 n<sub>e</sub> 的消融实验。"
+      },
+      {
+        "type": "image",
+        "file": "project/RMCD/image/ablation5.png",
+        "width": "60%",
+        "size": [
+          1024,
+          186
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Efficiency comparison between baselines and RMCD with different numbers of experts on ASSIST09.",
+        "zh": "在 ASSIST09 上比较基线方法与不同专家数量下 RMCD 的运行效率。"
+      },
+      {
+        "type": "heading",
+        "en": "Reference",
+        "zh": "参考文献"
+      }
+    ],
+    "bib": "@inproceedings{qu2026relation,\n  title={Relation-Aware Graph Learning with Mixture-of-Experts Prediction for Cognitive Diagnosis},\n  author={Qu, Jingwei and Zhang, Mingze and Zhang, Pingshun and Tao, Li and Wang, Ying and Yang, Zhaofang and Ling, Haibin},\n  booktitle={Proceedings of the International Joint Conference on Artificial Intelligence},\n  pages={2997--3005},\n  year={2026},\n  publisher={IJCAI},\n  doi={10.24963/ijcai.2026/333}\n}"
+  },
+  "LPCE": {
+    "title": "Mixture of Cluster-guided Experts for Retrieval-Augmented Label Placement",
+    "thumb": "assets/thumb/LPCE.webp",
+    "cover": "project/LPCE/image/introduction.jpg",
+    "meta": {
+      "zh": [
+        "张平顺<sup>1</sup> 车恩羽<sup>1</sup> 陈怡楠<sup>1</sup> <a href=\"https://bingyaohuang.github.io/\" target=\"_blank\" rel=\"noopener\">黄兵姚</a><sup>1</sup> <a href=\"https://en.westlake.edu.cn/faculty/haibin-ling.html\" target=\"_blank\" rel=\"noopener\">凌海滨</a><sup>2</sup> <a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">瞿经纬</a><sup>1∗</sup>",
+        "<sup>1</sup>西南大学 <sup>2</sup>西湖大学"
+      ],
+      "en": [
+        "Pingshun Zhang<sup>1</sup> Enyu Che<sup>1</sup> Yinan Chen<sup>1</sup> <a href=\"https://bingyaohuang.github.io/\" target=\"_blank\" rel=\"noopener\">Bingyao Huang</a><sup>1</sup> <a href=\"https://en.westlake.edu.cn/faculty/haibin-ling.html\" target=\"_blank\" rel=\"noopener\">Haibin Ling</a><sup>2</sup> <a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">Jingwei Qu</a><sup>1∗</sup>",
+        "<sup>1</sup>Southwest University <sup>2</sup>Westlake University"
+      ]
+    },
+    "links": {
+      "PDF": "publication/VIS-2025.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/LPCE"
+    },
+    "elements": [
+      {
+        "type": "heading",
+        "en": "Abstract",
+        "zh": "摘要"
+      },
+      {
+        "type": "text",
+        "en": "Text labels are widely used to convey auxiliary information in visualization and graphic design. The substantial variability in the categories and structures of labeled objects leads to diverse label layouts. Recent single-model learning-based solutions in label placement struggle to capture fine-grained differences between these layouts, which in turn limits their performance. In addition, although human designers often consult previous works to gain design insights, existing label layouts typically serve merely as training data, limiting the extent to which embedded design knowledge can be exploited. To address these challenges, we propose a mixture of cluster-guided experts (MoCE) solution for label placement. In this design, multiple experts jointly refine layout features, with each expert responsible for a specific cluster of layouts. A cluster-based gating function assigns input samples to experts based on representation clustering. We implement this idea through the Label Placement Cluster-guided Experts (LPCE) model, in which a MoCE layer integrates multiple feed-forward networks (FFNs), with each expert composed of a pair of FFNs. Furthermore, we introduce a retrieval augmentation strategy into LPCE, which retrieves and encodes reference layouts for each input sample to enrich its representations. Extensive experiments demonstrate that LPCE achieves superior performance in label placement, both quantitatively and qualitatively, surpassing a range of state-of-the-art baselines.",
+        "zh": "在可视化和图形设计中，文本注记广泛用于传达辅助信息。标注对象的类别和结构差异很大，注记布局也因此呈现出多种形式。现有基于学习的注记配置方法通常采用单一模型，难以捕捉布局之间的细微差异，因而性能受限。此外，设计师常通过参考已有作品获得灵感，而现有方法通常仅将已有布局用作训练数据，难以充分利用其中蕴含的设计知识。为此，我们提出了由聚类引导的混合专家方法（MoCE），让多个专家共同细化布局特征，每个专家负责一类布局。门控函数根据表征的聚类结果，将输入样本分配给相应专家。我们据此设计了聚类引导的注记配置专家模型（LPCE）。模型中的 MoCE 层整合了多个前馈网络（FFN），每个专家由两个前馈网络组成。我们还在 LPCE 中引入检索增强策略，为每个输入样本检索并编码参考布局，从而丰富样本表征。大量实验表明，在注记配置任务中，LPCE 的定量指标和定性表现均优于多种先进的基线方法。"
+      },
+      {
+        "type": "heading",
+        "en": "MoE-driven label placement with retrieval augmentation",
+        "zh": "结合检索增强的混合专家注记配置方法"
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/introduction.jpg",
+        "width": "60%",
+        "size": [
+          1713,
+          1400
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Architecture of LPCE",
+        "zh": "LPCE 模型架构"
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/architecture.jpg",
+        "width": "100%",
+        "size": [
+          6914,
+          1094
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Architecture of the RA module",
+        "zh": "检索增强（RA）模块架构"
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/RA.jpg",
+        "width": "60%",
+        "size": [
+          3406,
+          1452
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Five label layout styles. (a)-(e): 1-sided, 2-sided, 3-sided, 4-sided, and contour styles",
+        "zh": "五种注记布局风格。（a）至（e）依次为单侧、双侧、三侧、四侧和沿轮廓布局"
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/style.jpg",
+        "width": "100%",
+        "size": [
+          5513,
+          1152
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Architecture of the reference feature extractor",
+        "zh": "参考布局特征提取器架构"
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/classification.jpg",
+        "width": "60%",
+        "size": [
+          2763,
+          902
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Architecture of the MoCE layer",
+        "zh": "MoCE 层架构"
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/MoCE.jpg",
+        "width": "50%",
+        "size": [
+          2067,
+          2219
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Quantitative Results",
+        "zh": "定量结果"
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/quantitative.png",
+        "width": "100%",
+        "size": [
+          1952,
+          432
+        ]
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/quantitative2.png",
+        "width": "45%",
+        "size": [
+          1036,
+          468
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Comparison of label layout quality (PCK@0.05, IoU, LV, Overlap (%)) and efficiency on the SWU-AMIL dataset. Numbers in bold indicate the best performance.",
+        "zh": "各方法在 SWU-AMIL 数据集上的注记布局质量与运行效率对比。质量指标包括 PCK@0.05、IoU、LV 和重叠率（Overlap，%）。粗体数字表示最优结果。"
+      },
+      {
+        "type": "heading",
+        "en": "Qualitative Results",
+        "zh": "定性结果"
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/visualization.jpg",
+        "width": "100%",
+        "size": [
+          2995,
+          2158
+        ]
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/visualization2.jpg",
+        "width": "100%",
+        "size": [
+          2709,
+          1546
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Qualitative results on the AMIL dataset and four unseen samples.",
+        "zh": "AMIL 数据集及四个未见样本上的注记布局效果。"
+      },
+      {
+        "type": "heading",
+        "en": "User Study",
+        "zh": "用户研究"
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/user_study.png",
+        "width": "70%",
+        "size": [
+          5162,
+          3162
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Results of the user study: quality scores with 95% confidence intervals.",
+        "zh": "用户研究中的布局质量评分及其 95% 置信区间。"
+      },
+      {
+        "type": "heading",
+        "en": "Reference",
+        "zh": "参考文献"
+      }
+    ],
+    "bib": "@article{zhang2026mixture,\n  title={Mixture of Cluster-guided Experts for Retrieval-Augmented Label Placement},\n  author={Zhang, Pingshun and Che, Enyu and Chen, Yinan and Huang, Bingyao and Ling, Haibin and Qu, Jingwei},\n  journal={IEEE Transactions on Visualization and Computer Graphics},\n  volume={32},\n  number={1},\n  pages={418-428},\n  year={2026},\n  doi={10.1109/TVCG.2025.3642518}\n}"
+  },
+  "MPER": {
+    "title": "Multi-Prototype-based Embedding Refinement for Medical Image Segmentation",
+    "thumb": "assets/thumb/MPER.webp",
+    "cover": "project/MPER/image/architecture.jpg",
+    "meta": {
+      "zh": [
+        "毕雅莉<sup>1</sup> 车恩羽<sup>1</sup> 陈怡楠<sup>1</sup> 何垣鹏<sup>2</sup> <a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">瞿经纬</a><sup>1∗</sup>",
+        "<sup>1</sup>西南大学 <sup>2</sup>北京大学"
+      ],
+      "en": [
+        "Yali Bi<sup>1</sup> Enyu Che<sup>1</sup> Yinan Chen<sup>1</sup> Yuanpeng He<sup>2</sup> <a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">Jingwei Qu</a><sup>1∗</sup>",
+        "<sup>1</sup>Southwest University <sup>2</sup>Peking University"
+      ]
+    },
+    "links": {
+      "PDF": "publication/ICASSP-2025.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/MPER"
+    },
+    "elements": [
+      {
+        "type": "heading",
+        "en": "Abstract",
+        "zh": "摘要"
+      },
+      {
+        "type": "text",
+        "en": "Medical image segmentation aims to identify anatomical structures at the voxel-level. Segmentation accuracy relies on distinguishing voxel differences. Compared to advancements achieved in studies of the inter-class variance, the intra-class variance receives less attention. Moreover, traditional linear classifiers, limited by a single learnable weight per class, struggle to capture this finer distinction. To address the above challenges, we propose a Multi-Prototype-based Embedding Refinement method for semi-supervised medical image segmentation. Specifically, we design a multi-prototype-based classification strategy, rethinking the segmentation from the perspective of structural relationships between voxel embeddings. The intra-class variations are explored by clustering voxels along the distribution of multiple prototypes in each class. Next, we introduce a consistency constraint to alleviate the limitation of linear classifiers. This constraint integrates different classification granularities from a linear classifier and the proposed prototype-based classifier. In the thorough evaluation on two popular benchmarks, our method achieves superior performance compared with state-of-the-art methods.",
+        "zh": "医学图像分割旨在体素层面识别解剖结构，分割精度取决于模型区分不同体素的能力。已有研究在刻画类间差异方面取得了较大进展，对类内差异的关注则相对较少。此外，传统线性分类器为每个类别仅学习一个权重向量，难以捕捉这类更细微的差异。为此，我们提出了一种面向半监督医学图像分割的多原型嵌入细化方法（MPER）。我们从体素嵌入之间的结构关系出发重新审视分割任务，设计了基于多原型的分类策略。该策略根据每个类别中多个原型的分布对体素进行聚类，以挖掘类内差异。随后，我们引入一致性约束，将线性分类器与所提出的原型分类器在不同粒度上的分类结果结合起来，弥补线性分类器的局限。在两个常用基准数据集上的系统评测表明，我们的方法优于现有先进方法。"
+      },
+      {
+        "type": "heading",
+        "en": "Multi-Prototype-based Classification",
+        "zh": "基于多原型的分类"
+      },
+      {
+        "type": "image",
+        "file": "project/MPER/image/introduction.jpg",
+        "width": "60%",
+        "size": [
+          6090,
+          1912
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Architecture of MPER",
+        "zh": "MPER 模型架构"
+      },
+      {
+        "type": "image",
+        "file": "project/MPER/image/architecture.jpg",
+        "width": "100%",
+        "size": [
+          5688,
+          2566
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Quantitative Results",
+        "zh": "定量结果"
+      },
+      {
+        "type": "image",
+        "file": "project/MPER/image/quantitative.png",
+        "width": "55%",
+        "size": [
+          1507,
+          1163
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Comparison of segmentation quality on the LA dataset. \"Labeled\" and \"Unlabeled\" indicate the number and proportion of labeled and unlabeled samples, respectively. Values of four metrics, Dice coefficient, Jaccard index, 95HD, and ASD, are reported. Numbers in bold indicate the best performance.",
+        "zh": "各方法在 LA 数据集上的分割质量对比。表中“Labeled”和“Unlabeled”分别给出有标注和无标注样本的数量及占比。评测指标包括 Dice 系数、Jaccard 指数、95HD 和 ASD。粗体数字表示最优结果。"
+      },
+      {
+        "type": "image",
+        "file": "project/MPER/image/quantitative2.png",
+        "width": "55%",
+        "size": [
+          1527,
+          1163
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Comparison of segmentation quality on the ACDC dataset.",
+        "zh": "各方法在 ACDC 数据集上的分割质量对比。"
+      },
+      {
+        "type": "heading",
+        "en": "Qualitative Results",
+        "zh": "定性结果"
+      },
+      {
+        "type": "image",
+        "file": "project/MPER/image/visualization.jpg",
+        "width": "55%",
+        "size": [
+          6501,
+          2654
+        ]
+      },
+      {
+        "type": "text",
+        "en": "3D segmentation visualization on the LA dataset.",
+        "zh": "LA 数据集上的三维分割结果可视化。"
+      },
+      {
+        "type": "image",
+        "file": "project/MPER/image/visualization2.jpg",
+        "width": "50%",
+        "size": [
+          5706,
+          3561
+        ]
+      },
+      {
+        "type": "text",
+        "en": "2D segmentation visualization on the ACDC dataset.",
+        "zh": "ACDC 数据集上的二维分割结果可视化。"
+      },
+      {
+        "type": "heading",
+        "en": "Reference",
+        "zh": "参考文献"
+      }
+    ],
+    "bib": "@inproceedings{bi2025multi,\n  title={Multi-Prototype-based Embedding Refinement for Medical Image Segmentation},\n  author={Bi, Yali and Che, Enyu and Chen, Yinan and He, Yuanpeng and Qu, Jingwei},\n  booktitle={Proceedings of the IEEE International Conference on Acoustics, Speech and Signal Processing},\n  pages={1--5},\n  year={2025},\n  publisher={IEEE},\n  address={New York},\n  doi={10.1109/ICASSP49660.2025.10889249}\n}"
+  },
+  "LPGT": {
+    "title": "Graph Transformer for Label Placement",
+    "thumb": "assets/thumb/VIS-2024.webp",
+    "cover": "project/LPGT/image/introduction.jpg",
+    "meta": {
+      "zh": [
+        "<a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">瞿经纬</a><sup>1</sup> 张平顺<sup>1</sup> 车恩羽<sup>1</sup> 陈怡楠<sup>1</sup> <a href=\"https://en.westlake.edu.cn/faculty/haibin-ling.html\" target=\"_blank\" rel=\"noopener\">凌海滨</a><sup>2∗</sup>",
+        "<sup>1</sup>西南大学 <sup>2</sup>纽约州立大学石溪分校"
+      ],
+      "en": [
+        "<a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">Jingwei Qu</a><sup>1</sup> Pingshun Zhang<sup>1</sup> Enyu Che<sup>1</sup> Yinan Chen<sup>1</sup> <a href=\"https://en.westlake.edu.cn/faculty/haibin-ling.html\" target=\"_blank\" rel=\"noopener\">Haibin Ling</a><sup>2∗</sup>",
+        "<sup>1</sup>Southwest University <sup>2</sup>Stony Brook University"
+      ]
+    },
+    "links": {
+      "PDF": "publication/VIS-2024.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/LPGT",
+      "Data": "https://higa.teracloud.jp/share/11e16e39781d2703"
+    },
+    "elements": [
+      {
+        "type": "heading",
+        "en": "Abstract",
+        "zh": "摘要"
+      },
+      {
+        "type": "text",
+        "en": "Placing text labels is a common way to explain key elements in a given scene. Given a graphic input and original label information, how to place labels to meet both geometric and aesthetic requirements is an open challenging problem. Geometry-wise, traditional rule-driven solutions struggle to capture the complex interactions between labels, let alone consider graphical/appearance content. In terms of aesthetics, training/evaluation data ideally require nontrivial effort and expertise in design, thus resulting in a lack of decent datasets for learning-based methods. To address the above challenges, we formulate the task with a graph representation, where nodes correspond to labels and edges to interactions between labels, and treat label placement as a node position prediction problem. With this novel representation, we design a Label Placement Graph Transformer (LPGT) to predict label positions. Specifically, edge-level attention, conditioned on node representations, is introduced to reveal potential relationships between labels. To integrate graphic/image information, we design a feature aligning strategy that extracts deep features for nodes and edges efficiently. Next, to address the dataset issue, we collect commercial illustrations with professionally designed label layouts from household appliance manuals, and annotate them with useful information to create a novel dataset named the Appliance Manual Illustration Labels (AMIL) dataset. In the thorough evaluation on AMIL, our LPGT solution achieves promising label placement performance compared with popular baselines.",
+        "zh": "为场景中的关键元素添加文本注记，是解释这些元素的常用方式。给定图形和原始注记信息，如何配置注记以同时满足几何与审美要求，仍是一个有待解决的难题。在几何方面，传统的规则驱动方法难以刻画注记之间复杂的相互作用，也难以兼顾图形内容和视觉外观。在审美方面，制作高质量的训练和评测数据需要投入大量精力和专业设计知识，因此基于学习的方法缺少合适的数据集。为解决这些问题，我们将注记配置任务表示为图，用节点表示注记，用边表示注记间的相互作用，从而将注记配置转化为节点位置预测问题。基于这一表示，我们设计了用于预测注记位置的图 Transformer 模型（LPGT）。具体而言，我们以节点表征为条件引入边级注意力，挖掘注记之间的潜在关系。为融入图形和图像信息，我们设计了一种特征对齐策略，高效提取节点和边的深层特征。为解决数据集不足的问题，我们从家电说明书中收集了由专业人员设计注记布局的商业插图，并对相关信息进行标注，构建了家电说明书插图注记数据集（Appliance Manual Illustration Labels，AMIL）。在 AMIL 上的系统评测表明，与常用基线方法相比，LPGT 取得了良好的注记配置效果。"
+      },
+      {
+        "type": "heading",
+        "en": "GNN-driven label placement",
+        "zh": "基于图神经网络的注记配置"
+      },
+      {
+        "type": "image",
+        "file": "project/LPGT/image/introduction.jpg",
+        "width": "100%",
+        "size": [
+          6916,
+          986
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Architecture of LPGT",
+        "zh": "LPGT 模型架构"
+      },
+      {
+        "type": "image",
+        "file": "project/LPGT/image/architecture.jpg",
+        "width": "100%",
+        "size": [
+          6424,
+          2608
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "The k-th GNN module",
+        "zh": "第 k 个图神经网络模块"
+      },
+      {
+        "type": "image",
+        "file": "project/LPGT/image/GNN.jpg",
+        "width": "100%",
+        "size": [
+          6829,
+          994
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "An illustration with its annotations",
+        "zh": "插图及其标注示例"
+      },
+      {
+        "type": "image",
+        "file": "project/LPGT/image/sample.jpg",
+        "width": "50%",
+        "size": [
+          924,
+          461
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Data statistics of <a href=\"https://higa.teracloud.jp/share/11e16e39781d2703\" target=\"_blank\" rel=\"noopener\">the AMIL dataset</a>",
+        "zh": "<a href=\"https://higa.teracloud.jp/share/11e16e39781d2703\" target=\"_blank\" rel=\"noopener\">AMIL 数据集统计</a>"
+      },
+      {
+        "type": "image",
+        "file": "project/LPGT/image/dataset.png",
+        "width": "50%",
+        "size": [
+          2271,
+          1149
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Quantitative Results",
+        "zh": "定量结果"
+      },
+      {
+        "type": "image",
+        "file": "project/LPGT/image/quantitative.png",
+        "width": "100%",
+        "size": [
+          3041,
+          765
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Comparison of label layout quality PCK@0.05 (%) and efficiency on the AMIL dataset. Numbers in bold indicate the best performance.",
+        "zh": "各方法在 AMIL 数据集上的注记布局质量（PCK@0.05，%）与运行效率对比。粗体数字表示最优结果。"
+      },
+      {
+        "type": "heading",
+        "en": "Qualitative Results",
+        "zh": "定性结果"
+      },
+      {
+        "type": "image",
+        "file": "project/LPGT/image/visualization.jpg",
+        "width": "100%",
+        "size": [
+          3818,
+          2206
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Qualitative results on the AMIL dataset.",
+        "zh": "AMIL 数据集上的注记布局效果。"
+      },
+      {
+        "type": "heading",
+        "en": "User Study",
+        "zh": "用户研究"
+      },
+      {
+        "type": "image",
+        "file": "project/LPGT/image/user_study.png",
+        "width": "70%",
+        "size": [
+          2278,
+          1664
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Results of the user study: quality scores with 95% confidence intervals.",
+        "zh": "用户研究中的布局质量评分及其 95% 置信区间。"
+      },
+      {
+        "type": "heading",
+        "en": "Reference",
+        "zh": "参考文献"
+      }
+    ],
+    "bib": "@article{qu2025graph,\n  title={Graph Transformer for Label Placement},\n  author={Qu, Jingwei and Zhang, Pingshun and Che, Enyu and Chen, Yinan and Ling, Haibin},\n  journal={IEEE Transactions on Visualization and Computer Graphics},\n  volume={31},\n  number={1},\n  pages={1257-1267},\n  year={2025},\n  doi={10.1109/TVCG.2024.3456141}\n}"
+  },
+  "AMIL": {
+    "title": "SWU-AMIL Dataset",
+    "thumb": "assets/thumb/AMIL.webp",
+    "cover": "project/AMIL/image/sample.jpg",
+    "meta": {
+      "zh": [
+        "西南大学"
+      ],
+      "en": [
+        "Southwest University"
+      ]
+    },
+    "links": {
+      "v1.0": "https://higa.teracloud.jp/share/11e16e39781d2703",
+      "v2.0": "https://higa.teracloud.jp/share/11e166714db7d0e6"
+    },
+    "elements": [
+      {
+        "type": "text",
+        "en": "The <b>Appliance Manual Illustration Labels (AMIL)</b> dataset contains high-quality label layouts of illustrations from household appliance manuals. For each illustration, useful label placement information is extracted, including appliance category, label texts, label boxes, anchors, and leader lines. The AMIL dataset contains 869 label layouts across 11 appliance categories, including \"air conditioner\", \"dishwasher\", \"disinfection cabinet\", \"fridge\", \"gas stove\", \"oven\", \"panel\", \"remote\", \"washer\", \"water heater\", and \"water purifier\". These layouts are split into <b>695 / 174 samples for training and testing</b>, respectively. On average, each sample contains 9.0 labels, ranging from 1 to 27. In addition, the dataset offers a relatively balanced distribution between samples with fewer than 10 labels (529 samples) and those with 10 or more (340 samples), with a ratio of 1.56:1. Typically, each label is associated with an anchor, but multiple instances of an element each have their own anchor. In the AMIL dataset, 605 samples feature labels each with a single anchor, while the remaining 264 samples include at least one label with multiple anchors, resulting in a ratio of 2.29:1.",
+        "zh": "家电说明书插图注记数据集（Appliance Manual Illustration Labels，AMIL）收录了家电说明书中的高质量注记布局。我们为每幅插图提取了与注记配置相关的信息，包括家电类别、注记文本、注记框、锚点和引线。数据集共包含 869 个注记布局，涵盖空调、洗碗机、消毒柜、冰箱、燃气灶、烤箱、控制面板、遥控器、洗衣机、热水器和净水器 11 类对象。其中，训练集有 695 个样本，测试集有 174 个样本。每个样本包含 1 至 27 个注记，平均为 9.0 个。按注记数量划分，少于 10 个注记的样本有 529 个，至少有 10 个注记的样本有 340 个，两者之比为 1.56∶1，分布相对均衡。通常，一个注记对应一个锚点。如果同一元素在图中出现多次，每个实例都有各自的锚点。在 605 个样本中，每个注记都只对应一个锚点。其余 264 个样本中至少有一个注记对应多个锚点。两类样本之比为 2.29∶1。"
+      },
+      {
+        "type": "heading",
+        "en": "An illustration with its annotations",
+        "zh": "插图及其标注示例"
+      },
+      {
+        "type": "image",
+        "file": "project/LPGT/image/sample.jpg",
+        "width": "50%",
+        "size": [
+          924,
+          461
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Five label layout styles. (a)-(e): 1-sided, 2-sided, 3-sided, 4-sided, and contour styles",
+        "zh": "五种注记布局风格。（a）至（e）依次为单侧、双侧、三侧、四侧和沿轮廓布局"
+      },
+      {
+        "type": "image",
+        "file": "project/LPCE/image/style.jpg",
+        "width": "100%",
+        "size": [
+          5513,
+          1152
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Data statistics of the AMIL dataset",
+        "zh": "AMIL 数据集统计"
+      },
+      {
+        "type": "image",
+        "file": "project/LPGT/image/dataset.png",
+        "width": "50%",
+        "size": [
+          2271,
+          1149
+        ]
+      },
+      {
+        "type": "image",
+        "file": "project/AMIL/image/dataset.jpg",
+        "width": "50%",
+        "size": [
+          2834,
+          1458
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Reference",
+        "zh": "参考文献"
+      }
+    ],
+    "bib": "@article{qu2025graph,\n  title={Graph Transformer for Label Placement},\n  author={Qu, Jingwei and Zhang, Pingshun and Che, Enyu and Chen, Yinan and Ling, Haibin},\n  journal={IEEE Transactions on Visualization and Computer Graphics},\n  volume={31},\n  number={1},\n  pages={1257-1267},\n  year={2025},\n  doi={10.1109/TVCG.2024.3456141}\n}"
+  },
+  "MIAM": {
+    "title": "Multi-granularity Correlation Refinement for Semantic Correspondence",
+    "thumb": "assets/thumb/MIAM.webp",
+    "cover": "project/MIAM/image/architecture.jpg",
+    "meta": {
+      "zh": [
+        "梁振、车恩羽、肖国强、<a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">瞿经纬</a><sup>∗</sup>",
+        "西南大学"
+      ],
+      "en": [
+        "Zhen Liang, Enyu Che, Guoqiang Xiao, <a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">Jingwei Qu</a><sup>∗</sup>",
+        "Southwest University"
+      ]
+    },
+    "links": {
+      "PDF": "publication/ICME-2024.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/MIAM"
+    },
+    "elements": [
+      {
+        "type": "heading",
+        "en": "Abstract",
+        "zh": "摘要"
+      },
+      {
+        "type": "text",
+        "en": "Semantic correspondence aims to establish dense correspondences between semantically similar images. Multi-level image features have been commonly used in recent studies due to their rich information. However, this approach poses a challenging problem of how to distinguish the importance of multiple similarity scores for each candidate match. Moreover, the introduction of the level dimension increases ambiguous matches. To address these challenges, we develop a Multi-granularity Inter-level Attention-based Matching (MIAM) network. Specifically, multi-scale inter-level self-attention, conditioned on correlation patches of various sizes, is proposed to adjust the effect of similarities from different levels on building correspondences. Next, we introduce a dual dimensional re-weighting strategy to further alleviate the ambiguity issue. Based on the convolutional aggregation of the multi-level scores along the spatial and level dimensions, this strategy strengthens positive matches while suppressing negative ones. In the thorough evaluation on three semantic correspondence benchmarks, MIAM achieves competitive performance compared to popular methods.",
+        "zh": "语义对应任务旨在为语义相近的图像建立稠密对应关系。多层图像特征包含丰富的信息，因此在近年的研究中得到广泛应用。然而，对于每个候选匹配，如何判断来自不同层的多个相似度分数各有多重要，仍是一个难题。引入层级维度还会增加匹配的歧义性。为此，我们设计了基于多粒度层间注意力的匹配网络（MIAM）。具体而言，我们提出多尺度层间自注意力机制，以不同大小的局部相关性图块为条件，调节各层相似度对建立对应关系的影响。随后，我们引入双维度重加权策略，进一步缓解匹配歧义。该策略沿空间维度和层级维度对多层相似度分数进行卷积聚合，从而增强正确匹配，抑制错误匹配。在三个语义对应基准数据集上的系统评测表明，MIAM 与常用方法相比具有竞争力。"
+      },
+      {
+        "type": "heading",
+        "en": "Multi-level Correlation Map",
+        "zh": "多层相关性图"
+      },
+      {
+        "type": "image",
+        "file": "project/MIAM/image/motivation.jpg",
+        "width": "70%",
+        "size": [
+          5340,
+          2150
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Architecture of MIAM",
+        "zh": "MIAM 网络架构"
+      },
+      {
+        "type": "image",
+        "file": "project/MIAM/image/architecture.jpg",
+        "width": "100%",
+        "size": [
+          5197,
+          1347
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Multi-granularity Refinement",
+        "zh": "多粒度细化"
+      },
+      {
+        "type": "image",
+        "file": "project/MIAM/image/SLC.jpg",
+        "width": "100%",
+        "size": [
+          4459,
+          1276
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Quantitative Results",
+        "zh": "定量结果"
+      },
+      {
+        "type": "image",
+        "file": "project/MIAM/image/quantitative.png",
+        "width": "100%",
+        "size": [
+          2835,
+          1335
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Comparison of PCK@α<sub>τ</sub> (%) on PF-PASCAL, PF-WILLOW, and SPair-71k. Bold and underlined numbers indicate the best and the second best performance, respectively.",
+        "zh": "各方法在 PF-PASCAL、PF-WILLOW 和 SPair-71k 数据集上的 PCK@α<sub>τ</sub>（%）对比。粗体和下划线分别表示最优和次优结果。"
+      },
+      {
+        "type": "image",
+        "file": "project/MIAM/image/quantitative2.png",
+        "width": "55%",
+        "size": [
+          1369,
+          473
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Memory and run-time comparison.",
+        "zh": "内存占用与运行时间对比。"
+      },
+      {
+        "type": "heading",
+        "en": "Qualitative Results",
+        "zh": "定性结果"
+      },
+      {
+        "type": "image",
+        "file": "project/MIAM/image/visualize.jpg",
+        "width": "60%",
+        "size": [
+          4016,
+          4157
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Qualitative results on PF-PASCAL.",
+        "zh": "PF-PASCAL 数据集上的语义对应效果。"
+      },
+      {
+        "type": "heading",
+        "en": "Reference",
+        "zh": "参考文献"
+      }
+    ],
+    "bib": "@inproceedings{liang2024multi,\n  title={Multi-granularity Correlation Refinement for Semantic Correspondence},\n  author={Liang, Zhen and Che, Enyu and Xiao, Guoqiang and Qu, Jingwei},\n  booktitle={Proceedings of the IEEE International Conference on Multimedia &amp; Expo},\n  pages={1--6},\n  year={2024},\n  publisher={IEEE},\n  address={New York},\n  doi={10.1109/ICME57554.2024.10687853}\n}"
+  },
+  "EAGM": {
+    "title": "Adaptive Edge Attention for Graph Matching with Outliers",
+    "thumb": "assets/thumb/EAGM.webp",
+    "cover": "project/EAGM/image/architecture.jpg",
+    "meta": {
+      "zh": [
+        "<a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">瞿经纬</a><sup>1</sup> <a href=\"https://en.westlake.edu.cn/faculty/haibin-ling.html\" target=\"_blank\" rel=\"noopener\">凌海滨</a><sup>2</sup> <a href=\"https://github.com/zcrwind\" target=\"_blank\" rel=\"noopener\">张晨睿</a><sup>1</sup> <a href=\"https://www.icst.pku.edu.cn/xztd/xztd_01/1222609.htm\" target=\"_blank\" rel=\"noopener\">吕肖庆</a><sup>1</sup> <a href=\"https://www.wict.pku.edu.cn/cpdp/kydw/ggcy/1201884cpdp1297369.htm\" target=\"_blank\" rel=\"noopener\">汤帜</a><sup>1∗</sup>",
+        "<sup>1</sup>北京大学 <sup>2</sup>纽约州立大学石溪分校"
+      ],
+      "en": [
+        "<a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">Jingwei Qu</a><sup>1</sup> <a href=\"https://en.westlake.edu.cn/faculty/haibin-ling.html\" target=\"_blank\" rel=\"noopener\">Haibin Ling</a><sup>2</sup> <a href=\"https://github.com/zcrwind\" target=\"_blank\" rel=\"noopener\">Chenrui Zhang</a><sup>1</sup> <a href=\"https://www.icst.pku.edu.cn/xztd/xztd_01/1222609.htm\" target=\"_blank\" rel=\"noopener\">Xiaoqing Lyu</a><sup>1</sup> <a href=\"https://www.wict.pku.edu.cn/cpdp/kydw/ggcy/1201884cpdp1297369.htm\" target=\"_blank\" rel=\"noopener\">Zhi Tang</a><sup>1∗</sup>",
+        "<sup>1</sup>Peking University <sup>2</sup>Stony Brook University"
+      ]
+    },
+    "links": {
+      "PDF": "publication/IJCAI-2021.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/EAGM"
+    },
+    "elements": [
+      {
+        "type": "heading",
+        "en": "Abstract",
+        "zh": "摘要"
+      },
+      {
+        "type": "text",
+        "en": "Graph matching aims at establishing correspondence between node sets of given graphs while keeping the consistency between their edge sets. However, outliers in practical scenarios and equivalent learning of edge representations in deep learning methods are still challenging. To address these issues, we present an Edge Attention-adaptive Graph Matching (EAGM) network and a novel description of edge features. EAGM transforms the matching relation between two graphs into a node and edge classification problem over their assignment graph. To explore the potential of edges, EAGM learns edge attention on the assignment graph to 1) reveal the impact of each edge on graph matching, as well as 2) adjust the learning of edge representations adaptively. To alleviate issues caused by the outliers, we describe an edge by aggregating the semantic information over the space spanned by the edge. Such rich information provides clear distinctions between different edges (e.g., inlier-inlier edges vs. inlier-outlier edges), which further distinguishes outliers in the view of their associated edges. Extensive experiments demonstrate that EAGM achieves promising matching quality compared with state-of-the-arts, on cases both with and without outliers.",
+        "zh": "图匹配旨在建立给定图的节点集之间的对应关系，同时保持边集之间的一致性。实际场景中的离群点会干扰匹配，现有深度学习方法在学习边表示时也往往对所有边一视同仁。为此，我们提出了基于自适应边注意力的图匹配网络（EAGM），并设计了一种新的边特征描述方法。EAGM 将两张图之间的匹配问题转化为在其指派图上对节点和边进行分类的问题。为充分利用边的信息，EAGM 在指派图上学习边注意力，既能揭示每条边对图匹配的影响，又能自适应地调整边表示的学习过程。为减轻离群点的影响，我们汇聚每条边所跨空间内的语义信息来描述这条边。丰富的语义信息使模型能够区分不同类型的边，例如连接两个内点的边与连接内点和离群点的边，进而根据与节点相连的边识别离群点。大量实验表明，无论是否存在离群点，EAGM 与现有先进方法相比都能取得良好的匹配效果。"
+      },
+      {
+        "type": "heading",
+        "en": "Architecture of EAGM",
+        "zh": "EAGM 网络架构"
+      },
+      {
+        "type": "image",
+        "file": "project/EAGM/image/architecture.jpg",
+        "width": "100%",
+        "size": [
+          5688,
+          1649
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Edge Semantic Feature",
+        "zh": "边的语义特征"
+      },
+      {
+        "type": "image",
+        "file": "project/EAGM/image/edge_feature.jpg",
+        "width": "100%",
+        "size": [
+          2659,
+          438
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Dataset",
+        "zh": "数据集"
+      },
+      {
+        "type": "image",
+        "file": "project/EAGM/image/dataset.jpg",
+        "width": "80%",
+        "size": [
+          2271,
+          800
+        ]
+      },
+      {
+        "type": "heading",
+        "en": "Quantitative Results",
+        "zh": "定量结果"
+      },
+      {
+        "type": "image",
+        "file": "project/EAGM/image/pascalvoc.png",
+        "width": "100%",
+        "size": [
+          3064,
+          614
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Comparison of matching accuracy (%) on Pascal VOC. Numbers in red indicate the best performance.",
+        "zh": "各方法在 Pascal VOC 数据集上的匹配准确率（%）。红色数字表示最优结果。"
+      },
+      {
+        "type": "image",
+        "file": "project/EAGM/image/cmuhouse.png",
+        "width": "70%",
+        "size": [
+          1490,
+          535
+        ]
+      },
+      {
+        "type": "text",
+        "en": "Comparison of matching accuracy (%) on CMU House: (a) sampling gap, (b) outlier.",
+        "zh": "各方法在 CMU House 数据集上的匹配准确率（%）。（a）不同采样间隔下的结果。（b）不同离群点数量下的结果。"
+      },
+      {
+        "type": "heading",
+        "en": "Reference",
+        "zh": "参考文献"
+      }
+    ],
+    "bib": "@inproceedings{qu2021adaptive,\n  title={Adaptive Edge Attention for Graph Matching with Outliers},\n  author={Qu, Jingwei and Ling, Haibin and Zhang, Chenrui and Lyu, Xiaoqing and Tang, Zhi},\n  booktitle={Proceedings of the International Joint Conference on Artificial Intelligence},\n  pages={966--972},\n  year={2021},\n  publisher={IJCAI},\n  doi={10.24963/ijcai.2021/134}\n}"
+  }
+}

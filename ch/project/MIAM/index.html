@@ -1,144 +1,51 @@
-<!DOCTYPE HTML>
-<!--
-	Miniport by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html lang="en">
-	<head>
-		<title>MIAM</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="/assets/css/main.css" />
-		<link rel="apple-touch-icon" href="/images/swu.jpeg" />
-		<link rel="icon" href="/images/swu.ico" type="image/x-icon">
-    	<link rel="shortcut icon" href="/images/swu.ico" type="image/x-icon">
-	</head>
-	<body class="is-preload">
-
-		<!-- Nav -->
-			<nav id="nav">
-				<ul class="container">
-					<li><a href="/ch/index.html">个人主页</a></li>
-					<li><a href="/ch/publication.html">代表成果</a></li>
-					<li><a class="active" href="/ch/project.html">论文详解</a></li>
-					<li><a href="/ch/teaching.html">教学工作</a></li>
-					<li><a href="/ch/award.html">获奖情况</a></li>
-                    <li><a href="/ch/student.html">学生发展</a></li>
-                    <li><a href="/ch/service.html">学术服务</a></li>
-				</ul>
-			</nav>
-
-		<!-- Home -->
-			<article id="top" class="wrapper style1">
-				<div class="container">
-					<h1 class="project_name">Multi-granularity Correlation Refinement for Semantic Correspondence</h1>
-					<p style="text-align: center">
-						梁振 &nbsp; &nbsp;
-						车恩羽 &nbsp; &nbsp;
-                        肖国强 &nbsp; &nbsp;
-						<a href="https://jingweiqu.github.io/" target="_blank">瞿经纬</a><sup>&lowast;</sup>
-						<br>
-						西南大学
-						<br>
-						[<a href="/publication/ICME-2024.pdf" target="_blank">PDF</a>] &nbsp; &nbsp; [<a href="https://github.com/swu-qjw-lab/code/tree/main/MIAM" target="_blank">Code</a>]
-					</p>
-					<hr>
-					<h1 class="project_item">Abstract</h1>
-					<p>
-						Semantic correspondence aims to establish dense correspondences between semantically similar
-                        images. Multi-level image features have been commonly used in recent studies due to their rich
-                        information. However, this approach poses a challenging problem of how to distinguish the
-                        importance of multiple similarity scores for each candidate match. Moreover, the introduction
-                        of the level dimension increases ambiguous matches. To address these challenges, we develop a
-                        Multi-granularity Inter-level Attention-based Matching (MIAM) network. Specifically,
-                        multi-scale inter-level self-attention, conditioned on correlation patches of various sizes,
-                        is proposed to adjust the effect of similarities from different levels on building
-                        correspondences. Next, we introduce a dual dimensional re-weighting strategy to further
-                        alleviate the ambiguity issue. Based on the convolutional aggregation of the multi-level
-                        scores along the spatial and level dimensions, this strategy strengthens positive matches
-                        while suppressing negative ones. In the thorough evaluation on three semantic correspondence
-                        benchmarks, MIAM achieves competitive performance compared to popular methods.
-					</p>
-					<hr>
-
-                    <h1 class="project_item">Multi-level Correlation Map</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/MIAM/image/motivation.jpg" width="70%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Architecture of MIAM</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/MIAM/image/architecture.jpg" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Multi-granularity Refinement</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/MIAM/image/SLC.jpg" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Quantitative Results</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/MIAM/image/quantitative.png" alt=""/>
-					</span>
-					<p>
-						Comparison of PCK@&alpha;<sub>&tau;</sub> (%) on PF-PASCAL, PF-WILLOW, and SPair-71k. Bold and
-						underlined numbers indicate the best and the second best performance, respectively.
-					</p>
-					<br>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/MIAM/image/quantitative2.png" width="55%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Memory and run-time comparison.
-					</p>
-					<hr>
-
-					<h1 class="project_item">Qualitative Results</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/MIAM/image/visualize.jpg" width="60%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Qualitative results on PF-PASCAL.
-					</p>
-					<hr>
-
-					<h1 class="project_item">Reference</h1>
-					<table>
-						<tr>
-							<td>
-								<code>
-								@inproceedings{liang2024multi, <br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; title={Multi-granularity Correlation Refinement for Semantic Correspondence},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; author={Liang, Zhen and Che, Enyu and Xiao, Guoqiang and Qu, Jingwei},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; booktitle={Proceedings of the IEEE International Conference on Multimedia & Expo},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pages={1--6},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; year={2024},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; publisher={IEEE},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; address={New York},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; doi={10.1109/ICME57554.2024.10687853}<br>
-								}
-								</code>
-							</td>
-						</tr>
-					</table>
-					<hr>
-					<footer>
-						<b>联系方式：</b>如有任何疑问，欢迎通过邮箱qujingwei@swu.edu.cn与瞿经纬联系。
-					</footer>
-					<hr style="margin-bottom: 0">
-				</div>
-			</article>
-
-	<!-- Scripts -->
-			<script src="/assets/js/jquery.min.js"></script>
-			<script src="/assets/js/jquery.scrolly.min.js"></script>
-			<script src="/assets/js/browser.min.js"></script>
-			<script src="/assets/js/breakpoints.min.js"></script>
-			<script src="/assets/js/util.js"></script>
-			<script src="/assets/js/main.js"></script>
-	</body>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-granularity Correlation Refinement for Semantic Correspondence | 瞿经纬 · 西南大学</title>
+<meta name="description" content="Multi-granularity Correlation Refinement for Semantic Correspondence | 瞿经纬 · 西南大学">
+<link rel="alternate" hreflang="en" href="../../../project/MIAM/index.html">
+<link rel="icon" href="../../../images/swu.ico">
+<link rel="apple-touch-icon" href="../../../images/swu.png">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="mast" id="top">
+ <div class="wrap bar">
+  <a class="brand" href="../../index.html"><img src="../../../images/seal.png" width="43" height="43" alt=""><span>西南大学</span></a>
+  <nav id="primary" aria-label="主导航"><a href="../../index.html">首页</a>
+<a href="../../publication.html">代表成果</a>
+<a href="../../project.html" aria-current="page">论文详解</a>
+<a href="../../funding.html">科研项目</a>
+<a href="../../teaching.html">教学工作</a>
+<a href="../../award.html">获奖情况</a>
+<a href="../../student.html">学生发展</a>
+</nav>
+  <a class="language" href="../../../project/MIAM/index.html" lang="en" hreflang="en" aria-label="Switch to English"><svg class="ico i-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>English</a>
+  <button class="menu" type="button" aria-controls="primary" aria-expanded="false" aria-label="导航菜单"><svg class="ico i-menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+ </div>
+</header>
+<main id="main"><article class="wrap detail"><header class="paperhead">
+    <div class="eyebrow"><a href="../../project.html">论文详解</a> <span> / </span> ICME 2024</div>
+    <h1>Multi-granularity Correlation Refinement for Semantic Correspondence</h1><div class="authors"><p>梁振、车恩羽、肖国强、<a href="https://jingweiqu.github.io/" target="_blank" rel="noopener">瞿经纬</a><sup>∗</sup></p><p>西南大学</p></div><div class="resources"><a href="../../../publication/ICME-2024.pdf" target="_blank" rel="noopener"><svg class="ico i-pdf" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H5v20h14V7l-5-5Z M14 2v6h5M8.5 13h7M8.5 17h5"/></svg>PDF</a><a href="https://github.com/swu-qjw-lab/code/tree/main/MIAM" target="_blank" rel="noopener"><svg class="ico i-code" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 6-6 6 6 6M16.5 6l6 6-6 6M14 3l-4 18"/></svg>代码</a></div></header><h2 id="section-0">摘要</h2><p class="summary">语义对应任务旨在为语义相近的图像建立稠密对应关系。多层图像特征包含丰富的信息，因此在近年的研究中得到广泛应用。然而，对于每个候选匹配，如何判断来自不同层的多个相似度分数各有多重要，仍是一个难题。引入层级维度还会增加匹配的歧义性。为此，我们设计了基于多粒度层间注意力的匹配网络（MIAM）。具体而言，我们提出多尺度层间自注意力机制，以不同大小的局部相关性图块为条件，调节各层相似度对建立对应关系的影响。随后，我们引入双维度重加权策略，进一步缓解匹配歧义。该策略沿空间维度和层级维度对多层相似度分数进行卷积聚合，从而增强正确匹配，抑制错误匹配。在三个语义对应基准数据集上的系统评测表明，MIAM 与常用方法相比具有竞争力。</p><h2 id="section-2">多层相关性图</h2><a class="visual" href="../../../project/MIAM/image/motivation.jpg" data-zoom aria-label="放大查看 多层相关性图" style="--w:70%" id="figure-1"><img width="5340" height="2150" src="../../../project/MIAM/image/motivation.jpg" alt="多层相关性图" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-4">MIAM 网络架构</h2><a class="visual" href="../../../project/MIAM/image/architecture.jpg" data-zoom aria-label="放大查看 MIAM 网络架构" style="--w:100%" id="figure-2"><img width="5197" height="1347" src="../../../project/MIAM/image/architecture.jpg" alt="MIAM 网络架构" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-6">多粒度细化</h2><a class="visual" href="../../../project/MIAM/image/SLC.jpg" data-zoom aria-label="放大查看 多粒度细化" style="--w:100%" id="figure-3"><img width="4459" height="1276" src="../../../project/MIAM/image/SLC.jpg" alt="多粒度细化" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-8">定量结果</h2><a class="visual" href="../../../project/MIAM/image/quantitative.png" data-zoom aria-label="放大查看 定量结果" style="--w:100%" id="figure-4"><img width="2835" height="1335" src="../../../project/MIAM/image/quantitative.png" alt="定量结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">各方法在 PF-PASCAL、PF-WILLOW 和 SPair-71k 数据集上的 PCK@α<sub>τ</sub>（%）对比。粗体和下划线分别表示最优和次优结果。</p><a class="visual" href="../../../project/MIAM/image/quantitative2.png" data-zoom aria-label="放大查看 定量结果" style="--w:55%" id="figure-5"><img width="1369" height="473" src="../../../project/MIAM/image/quantitative2.png" alt="定量结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">内存占用与运行时间对比。</p><h2 id="section-13">定性结果</h2><a class="visual" href="../../../project/MIAM/image/visualize.jpg" data-zoom aria-label="放大查看 定性结果" style="--w:60%" id="figure-6"><img width="4016" height="4157" src="../../../project/MIAM/image/visualize.jpg" alt="定性结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">PF-PASCAL 数据集上的语义对应效果。</p><h2 id="section-16">参考文献</h2><div class="bib"><button type="button" data-copy><svg class="ico i-copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="14" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2"/></svg><span>复制 BibTeX</span></button><pre><code>@inproceedings{liang2024multi,
+  title={Multi-granularity Correlation Refinement for Semantic Correspondence},
+  author={Liang, Zhen and Che, Enyu and Xiao, Guoqiang and Qu, Jingwei},
+  booktitle={Proceedings of the IEEE International Conference on Multimedia \&amp; Expo},
+  pages={1--6},
+  year={2024},
+  publisher={IEEE},
+  address={New York},
+  doi={10.1109/ICME57554.2024.10687853}
+}</code></pre></div>
+    <p class="contact">如有疑问，欢迎联系瞿经纬。 <a class="email" href="mailto:qujingwei@swu.edu.cn"><svg class="ico i-mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.1"/><path d="M3 6l9 7 9-7"/></svg>qujingwei@swu.edu.cn</a></p></article></main>
+<footer class="foot">
+ <div class="wrap footin"><span>© 瞿经纬 · 西南大学　版权所有，保留所有权利。</span>
+ <a href="#top" data-top>返回顶部</a></div>
+</footer>
+<dialog id="lightbox" aria-label="图片预览"><div class="viewer"><a target="_blank" rel="noopener">查看原图</a><button autofocus type="button" aria-label="关闭"><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><img alt=""></dialog>
+</body>
 </html>

@@ -1,130 +1,50 @@
-<!DOCTYPE HTML>
-<!--
-	Miniport by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html lang="en">
-	<head>
-		<title>EAGM</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="/assets/css/main.css" />
-		<link rel="apple-touch-icon" href="/images/swu.jpeg" />
-		<link rel="icon" href="/images/swu.ico" type="image/x-icon">
-    	<link rel="shortcut icon" href="/images/swu.ico" type="image/x-icon">
-	</head>
-	<body class="is-preload">
-
-		<!-- Nav -->
-			<nav id="nav">
-				<ul class="container">
-					<li><a href="/ch/index.html">个人主页</a></li>
-					<li><a href="/ch/publication.html">代表成果</a></li>
-					<li><a class="active" href="/ch/project.html">论文详解</a></li>
-					<li><a href="/ch/teaching.html">教学工作</a></li>
-					<li><a href="/ch/award.html">获奖情况</a></li>
-                    <li><a href="/ch/student.html">学生发展</a></li>
-                    <li><a href="/ch/service.html">学术服务</a></li>
-				</ul>
-			</nav>
-
-		<!-- Home -->
-			<article id="top" class="wrapper style1">
-				<div class="container">
-					<h1 class="project_name">Adaptive Edge Attention for Graph Matching with Outliers</h1>
-					<p style="text-align: center">
-						<a href="https://jingweiqu.github.io/" target="_blank">瞿经纬</a><sup>1</sup> &nbsp; &nbsp;
-						<a href="https://en.westlake.edu.cn/faculty/haibin-ling.html" target="_blank">凌海滨</a><sup>2</sup> &nbsp; &nbsp;
-						<a href="https://github.com/zcrwind" target="_blank">张晨睿</a><sup>1</sup> &nbsp; &nbsp;
-						<a href="https://www.icst.pku.edu.cn/xztd/xztd_01/1222609.htm" target="_blank">吕肖庆</a><sup>1</sup> &nbsp; &nbsp;
-						<a href="https://www.wict.pku.edu.cn/cpdp/kydw/ggcy/1201884cpdp1297369.htm" target="_blank">汤帜</a><sup>1&lowast;</sup>
-						<br>
-						<sup>1</sup>北京大学 &nbsp; &nbsp; <sup>2</sup>纽约州立大学石溪分校
-						<br>
-						[<a href="/publication/IJCAI-2021.pdf" target="_blank">PDF</a>] &nbsp; &nbsp; [<a href="https://github.com/swu-qjw-lab/code/tree/main/EAGM" target="_blank">Code</a>]
-					</p>
-					<hr>
-					<h1 class="project_item">Abstract</h1>
-					<p>
-						Graph matching aims at establishing correspondence between node sets of given graphs while
-						keeping the consistency between their edge sets. However, outliers in practical scenarios
-						and equivalent learning of edge representations in deep learning methods are still challenging.
-						To address these issues, we present an Edge Attention-adaptive Graph Matching (EAGM) network
-						and a novel description of edge features. EAGM transforms the matching relation between two
-						graphs into a node and edge classification problem over their assignment graph. To explore the
-						potential of edges, EAGM learns edge attention on the assignment graph to 1) reveal the impact
-						of each edge on graph matching, as well as 2) adjust the learning of edge representations
-						adaptively. To alleviate issues caused by the outliers, we describe an edge by aggregating the
-						semantic information over the space spanned by the edge. Such rich information provides clear
-						distinctions between different edges (e.g., inlier-inlier edges vs. inlier-outlier edges),
-						which further distinguishes outliers in the view of their associated edges. Extensive
-						experiments demonstrate that EAGM achieves promising matching quality compared with
-						state-of-the-arts, on cases both with and without outliers.
-					</p>
-					<hr>
-					<h1 class="project_item">Architecture of EAGM</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/EAGM/image/architecture.jpg" alt=""/>
-					</span>
-					<hr>
-					<h1 class="project_item">Edge Semantic Feature</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/EAGM/image/edge_feature.jpg" alt=""/>
-					</span>
-					<hr>
-					<h1 class="project_item">Dataset</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/EAGM/image/dataset.jpg" width="80%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-					<h1 class="project_item">Quantitative Results</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/EAGM/image/pascalvoc.png" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Comparison of matching accuracy (%) on Pascal VOC. Numbers in red indicate the best performance.
-					</p>
-					<br>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/EAGM/image/cmuhouse.png" width="70%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Comparison of matching accuracy (%) on CMU House: (a) sampling gap, (b) outlier.
-					</p>
-					<hr>
-					<h1 class="project_item">Reference</h1>
-					<table>
-						<tr>
-							<td>
-								<code>
-								@inproceedings{qu2021adaptive, <br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; title={Adaptive Edge Attention for Graph Matching with Outliers},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; author={Qu, Jingwei and Ling, Haibin and Zhang, Chenrui and Lyu, Xiaoqing and Tang, Zhi},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; booktitle={Proceedings of the International Joint Conference on Artificial Intelligence},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pages={966--972},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; year={2021},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; publisher={IJCAI},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; doi={10.24963/ijcai.2021/134}<br>
-								}
-								</code>
-							</td>
-						</tr>
-					</table>
-					<hr>
-					<footer>
-						<b>联系方式：</b>如有任何疑问，欢迎通过邮箱qujingwei@swu.edu.cn与瞿经纬联系。
-					</footer>
-					<hr style="margin-bottom: 0">
-				</div>
-			</article>
-
-	<!-- Scripts -->
-			<script src="/assets/js/jquery.min.js"></script>
-			<script src="/assets/js/jquery.scrolly.min.js"></script>
-			<script src="/assets/js/browser.min.js"></script>
-			<script src="/assets/js/breakpoints.min.js"></script>
-			<script src="/assets/js/util.js"></script>
-			<script src="/assets/js/main.js"></script>
-	</body>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adaptive Edge Attention for Graph Matching with Outliers | 瞿经纬 · 西南大学</title>
+<meta name="description" content="Adaptive Edge Attention for Graph Matching with Outliers | 瞿经纬 · 西南大学">
+<link rel="alternate" hreflang="en" href="../../../project/EAGM/index.html">
+<link rel="icon" href="../../../images/swu.ico">
+<link rel="apple-touch-icon" href="../../../images/swu.png">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="mast" id="top">
+ <div class="wrap bar">
+  <a class="brand" href="../../index.html"><img src="../../../images/seal.png" width="43" height="43" alt=""><span>西南大学</span></a>
+  <nav id="primary" aria-label="主导航"><a href="../../index.html">首页</a>
+<a href="../../publication.html">代表成果</a>
+<a href="../../project.html" aria-current="page">论文详解</a>
+<a href="../../funding.html">科研项目</a>
+<a href="../../teaching.html">教学工作</a>
+<a href="../../award.html">获奖情况</a>
+<a href="../../student.html">学生发展</a>
+</nav>
+  <a class="language" href="../../../project/EAGM/index.html" lang="en" hreflang="en" aria-label="Switch to English"><svg class="ico i-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>English</a>
+  <button class="menu" type="button" aria-controls="primary" aria-expanded="false" aria-label="导航菜单"><svg class="ico i-menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+ </div>
+</header>
+<main id="main"><article class="wrap detail"><header class="paperhead">
+    <div class="eyebrow"><a href="../../project.html">论文详解</a> <span> / </span> IJCAI 2021</div>
+    <h1>Adaptive Edge Attention for Graph Matching with Outliers</h1><div class="authors"><p><a href="https://jingweiqu.github.io/" target="_blank" rel="noopener">瞿经纬</a><sup>1</sup> <a href="https://en.westlake.edu.cn/faculty/haibin-ling.html" target="_blank" rel="noopener">凌海滨</a><sup>2</sup> <a href="https://github.com/zcrwind" target="_blank" rel="noopener">张晨睿</a><sup>1</sup> <a href="https://www.icst.pku.edu.cn/xztd/xztd_01/1222609.htm" target="_blank" rel="noopener">吕肖庆</a><sup>1</sup> <a href="https://www.wict.pku.edu.cn/cpdp/kydw/ggcy/1201884cpdp1297369.htm" target="_blank" rel="noopener">汤帜</a><sup>1∗</sup></p><p><sup>1</sup>北京大学 <sup>2</sup>纽约州立大学石溪分校</p></div><div class="resources"><a href="../../../publication/IJCAI-2021.pdf" target="_blank" rel="noopener"><svg class="ico i-pdf" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H5v20h14V7l-5-5Z M14 2v6h5M8.5 13h7M8.5 17h5"/></svg>PDF</a><a href="https://github.com/swu-qjw-lab/code/tree/main/EAGM" target="_blank" rel="noopener"><svg class="ico i-code" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 6-6 6 6 6M16.5 6l6 6-6 6M14 3l-4 18"/></svg>代码</a></div></header><h2 id="section-0">摘要</h2><p class="summary">图匹配旨在建立给定图的节点集之间的对应关系，同时保持边集之间的一致性。实际场景中的离群点会干扰匹配，现有深度学习方法在学习边表示时也往往对所有边一视同仁。为此，我们提出了基于自适应边注意力的图匹配网络（EAGM），并设计了一种新的边特征描述方法。EAGM 将两张图之间的匹配问题转化为在其指派图上对节点和边进行分类的问题。为充分利用边的信息，EAGM 在指派图上学习边注意力，既能揭示每条边对图匹配的影响，又能自适应地调整边表示的学习过程。为减轻离群点的影响，我们汇聚每条边所跨空间内的语义信息来描述这条边。丰富的语义信息使模型能够区分不同类型的边，例如连接两个内点的边与连接内点和离群点的边，进而根据与节点相连的边识别离群点。大量实验表明，无论是否存在离群点，EAGM 与现有先进方法相比都能取得良好的匹配效果。</p><h2 id="section-2">EAGM 网络架构</h2><a class="visual" href="../../../project/EAGM/image/architecture.jpg" data-zoom aria-label="放大查看 EAGM 网络架构" style="--w:100%" id="figure-1"><img width="5688" height="1649" src="../../../project/EAGM/image/architecture.jpg" alt="EAGM 网络架构" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-4">边的语义特征</h2><a class="visual" href="../../../project/EAGM/image/edge_feature.jpg" data-zoom aria-label="放大查看 边的语义特征" style="--w:100%" id="figure-2"><img width="2659" height="438" src="../../../project/EAGM/image/edge_feature.jpg" alt="边的语义特征" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-6">数据集</h2><a class="visual" href="../../../project/EAGM/image/dataset.jpg" data-zoom aria-label="放大查看 数据集" style="--w:80%" id="figure-3"><img width="2271" height="800" src="../../../project/EAGM/image/dataset.jpg" alt="数据集" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-8">定量结果</h2><a class="visual" href="../../../project/EAGM/image/pascalvoc.png" data-zoom aria-label="放大查看 定量结果" style="--w:100%" id="figure-4"><img width="3064" height="614" src="../../../project/EAGM/image/pascalvoc.png" alt="定量结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">各方法在 Pascal VOC 数据集上的匹配准确率（%）。红色数字表示最优结果。</p><a class="visual" href="../../../project/EAGM/image/cmuhouse.png" data-zoom aria-label="放大查看 定量结果" style="--w:70%" id="figure-5"><img width="1490" height="535" src="../../../project/EAGM/image/cmuhouse.png" alt="定量结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">各方法在 CMU House 数据集上的匹配准确率（%）。（a）不同采样间隔下的结果。（b）不同离群点数量下的结果。</p><h2 id="section-13">参考文献</h2><div class="bib"><button type="button" data-copy><svg class="ico i-copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="14" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2"/></svg><span>复制 BibTeX</span></button><pre><code>@inproceedings{qu2021adaptive,
+  title={Adaptive Edge Attention for Graph Matching with Outliers},
+  author={Qu, Jingwei and Ling, Haibin and Zhang, Chenrui and Lyu, Xiaoqing and Tang, Zhi},
+  booktitle={Proceedings of the International Joint Conference on Artificial Intelligence},
+  pages={966--972},
+  year={2021},
+  publisher={IJCAI},
+  doi={10.24963/ijcai.2021/134}
+}</code></pre></div>
+    <p class="contact">如有疑问，欢迎联系瞿经纬。 <a class="email" href="mailto:qujingwei@swu.edu.cn"><svg class="ico i-mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.1"/><path d="M3 6l9 7 9-7"/></svg>qujingwei@swu.edu.cn</a></p></article></main>
+<footer class="foot">
+ <div class="wrap footin"><span>© 瞿经纬 · 西南大学　版权所有，保留所有权利。</span>
+ <a href="#top" data-top>返回顶部</a></div>
+</footer>
+<dialog id="lightbox" aria-label="图片预览"><div class="viewer"><a target="_blank" rel="noopener">查看原图</a><button autofocus type="button" aria-label="关闭"><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><img alt=""></dialog>
+</body>
 </html>

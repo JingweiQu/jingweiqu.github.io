@@ -1,160 +1,51 @@
-<!DOCTYPE HTML>
-<!--
-	Miniport by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html lang="en">
-	<head>
-		<title>LPCE</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="/assets/css/main.css" />
-		<link rel="apple-touch-icon" href="/images/swu.jpeg" />
-		<link rel="icon" href="/images/swu.ico" type="image/x-icon">
-    	<link rel="shortcut icon" href="/images/swu.ico" type="image/x-icon">
-	</head>
-	<body class="is-preload">
-
-		<!-- Nav -->
-			<nav id="nav">
-				<ul class="container">
-					<li><a href="/ch/index.html">个人主页</a></li>
-					<li><a href="/ch/publication.html">代表成果</a></li>
-					<li><a class="active" href="/ch/project.html">论文详解</a></li>
-					<li><a href="/ch/teaching.html">教学工作</a></li>
-					<li><a href="/ch/award.html">获奖情况</a></li>
-                    <li><a href="/ch/student.html">学生发展</a></li>
-                    <li><a href="/ch/service.html">学术服务</a></li>
-				</ul>
-			</nav>
-
-		<!-- Home -->
-			<article id="top" class="wrapper style1">
-				<div class="container">
-					<h1 class="project_name">Mixture of Cluster-guided Experts for Retrieval-Augmented Label Placement</h1>
-					<p style="text-align: center">
-                        张平顺<sup>1</sup> &nbsp; &nbsp;
-                        车恩羽<sup>1</sup> &nbsp; &nbsp;
-                        陈怡楠<sup>1</sup> &nbsp; &nbsp;
-						<a href="https://bingyaohuang.github.io/" target="_blank">黄兵姚</a><sup>1</sup> &nbsp; &nbsp;
-						<a href="https://en.westlake.edu.cn/faculty/haibin-ling.html" target="_blank">凌海滨</a><sup>2</sup> &nbsp; &nbsp;
-						<a href="https://jingweiqu.github.io/" target="_blank">瞿经纬</a><sup>1&lowast;</sup>
-						<br>
-						<sup>1</sup>西南大学 &nbsp; &nbsp; <sup>2</sup>西湖大学
-						<br>
-						[<a href="/publication/VIS-2025.pdf" target="_blank">PDF</a>] &nbsp; &nbsp;
-						[<a href="https://github.com/swu-qjw-lab/code/tree/main/LPCE" target="_blank">Code</a>]
-					</p>
-					<hr>
-					<h1 class="project_item">Abstract</h1>
-					<p>
-						Text labels are widely used to convey auxiliary information in visualization and graphic design. The substantial variability in the categories and structures of labeled objects leads to diverse label layouts. Recent single-model learning-based solutions in label placement struggle to capture fine-grained differences between these layouts, which in turn limits their performance. In addition, although human designers often consult previous works to gain design insights, existing label layouts typically serve merely as training data, limiting the extent to which embedded design knowledge can be exploited. To address these challenges, we propose a mixture of cluster-guided experts (MoCE) solution for label placement. In this design, multiple experts jointly refine layout features, with each expert responsible for a specific cluster of layouts. A cluster-based gating function assigns input samples to experts based on representation clustering. We implement this idea through the Label Placement Cluster-guided Experts (LPCE) model, in which a MoCE layer integrates multiple feed-forward networks (FFNs), with each expert composed of a pair of FFNs. Furthermore, we introduce a retrieval augmentation strategy into LPCE, which retrieves and encodes reference layouts for each input sample to enrich its representations. Extensive experiments demonstrate that LPCE achieves superior performance in label placement, both quantitatively and qualitatively, surpassing a range of state-of-the-art baselines.
-					</p>
-					<hr>
-
-					<h1 class="project_item">MoE-driven label placement with retrieval augmentation</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPCE/image/introduction.jpg" width="60%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Architecture of LPCE</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPCE/image/architecture.jpg" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Architecture of the RA module</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPCE/image/RA.jpg" width="60%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Five label layout styles. (a)-(e): 1-sided, 2-sided, 3-sided, 4-sided, and contour styles</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPCE/image/style.jpg" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Architecture of the reference feature extractor</a></h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPCE/image/classification.jpg" width="60%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Architecture of the MoCE layer</a></h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPCE/image/MoCE.jpg" width="50%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Quantitative Results</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPCE/image/quantitative.png" alt=""/>
-					</span>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPCE/image/quantitative2.png" width="45%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p>
-						Comparison of label layout quality (PCK@0.05, IoU, LV, Overlap (%)) and efficiency on the SWU-AMIL dataset. Numbers in bold indicate the best performance.
-					</p>
-					<hr>
-
-					<h1 class="project_item">Qualitative Results</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPCE/image/visualization.jpg" alt=""/>
-					</span>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPCE/image/visualization2.jpg" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Qualitative results on the AMIL dataset and four unseen samples.
-					</p>
-					<hr>
-
-					<h1 class="project_item">User Study</h1>
-					<span style="margin-left: auto;margin-right: auto" >
-						<img src="/project/LPCE/image/user_study.png" width="70%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Results of the user study: quality scores with 95% confidence intervals.
-					</p>
-					<hr>
-
-					<h1 class="project_item">Reference</h1>
-					<table>
-						<tr>
-							<td>
-								<code>
-								@article{zhang2026mixture, <br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; title={Mixture of Cluster-guided Experts for Retrieval-Augmented Label Placement},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; author={Zhang, Pingshun and Che, Enyu and Chen, Yinan and Huang, Bingyao and Ling, Haibin and Qu, Jingwei},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; journal={IEEE Transactions on Visualization and Computer Graphics},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; volume={32},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; number={1},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pages={418-428},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; year={2026},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; doi={10.1109/TVCG.2025.3642518}<br>
-								}
-								</code>
-							</td>
-						</tr>
-					</table>
-					<hr>
-					<footer>
-						<b>联系方式：</b>如有任何疑问，欢迎通过邮箱qujingwei@swu.edu.cn与瞿经纬联系。
-					</footer>
-					<hr style="margin-bottom: 0">
-				</div>
-			</article>
-
-	<!-- Scripts -->
-			<script src="/assets/js/jquery.min.js"></script>
-			<script src="/assets/js/jquery.scrolly.min.js"></script>
-			<script src="/assets/js/browser.min.js"></script>
-			<script src="/assets/js/breakpoints.min.js"></script>
-			<script src="/assets/js/util.js"></script>
-			<script src="/assets/js/main.js"></script>
-	</body>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mixture of Cluster-guided Experts for Retrieval-Augmented Label Placement | 瞿经纬 · 西南大学</title>
+<meta name="description" content="Mixture of Cluster-guided Experts for Retrieval-Augmented Label Placement | 瞿经纬 · 西南大学">
+<link rel="alternate" hreflang="en" href="../../../project/LPCE/index.html">
+<link rel="icon" href="../../../images/swu.ico">
+<link rel="apple-touch-icon" href="../../../images/swu.png">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="mast" id="top">
+ <div class="wrap bar">
+  <a class="brand" href="../../index.html"><img src="../../../images/seal.png" width="43" height="43" alt=""><span>西南大学</span></a>
+  <nav id="primary" aria-label="主导航"><a href="../../index.html">首页</a>
+<a href="../../publication.html">代表成果</a>
+<a href="../../project.html" aria-current="page">论文详解</a>
+<a href="../../funding.html">科研项目</a>
+<a href="../../teaching.html">教学工作</a>
+<a href="../../award.html">获奖情况</a>
+<a href="../../student.html">学生发展</a>
+</nav>
+  <a class="language" href="../../../project/LPCE/index.html" lang="en" hreflang="en" aria-label="Switch to English"><svg class="ico i-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>English</a>
+  <button class="menu" type="button" aria-controls="primary" aria-expanded="false" aria-label="导航菜单"><svg class="ico i-menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+ </div>
+</header>
+<main id="main"><article class="wrap detail"><header class="paperhead">
+    <div class="eyebrow"><a href="../../project.html">论文详解</a> <span> / </span> IEEE VIS 2025 · TVCG</div>
+    <h1>Mixture of Cluster-guided Experts for Retrieval-Augmented Label Placement</h1><div class="authors"><p>张平顺<sup>1</sup> 车恩羽<sup>1</sup> 陈怡楠<sup>1</sup> <a href="https://bingyaohuang.github.io/" target="_blank" rel="noopener">黄兵姚</a><sup>1</sup> <a href="https://en.westlake.edu.cn/faculty/haibin-ling.html" target="_blank" rel="noopener">凌海滨</a><sup>2</sup> <a href="https://jingweiqu.github.io/" target="_blank" rel="noopener">瞿经纬</a><sup>1∗</sup></p><p><sup>1</sup>西南大学 <sup>2</sup>西湖大学</p></div><div class="resources"><a href="../../../publication/VIS-2025.pdf" target="_blank" rel="noopener"><svg class="ico i-pdf" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H5v20h14V7l-5-5Z M14 2v6h5M8.5 13h7M8.5 17h5"/></svg>PDF</a><a href="https://github.com/swu-qjw-lab/code/tree/main/LPCE" target="_blank" rel="noopener"><svg class="ico i-code" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 6-6 6 6 6M16.5 6l6 6-6 6M14 3l-4 18"/></svg>代码</a></div></header><h2 id="section-0">摘要</h2><p class="summary">在可视化和图形设计中，文本注记广泛用于传达辅助信息。标注对象的类别和结构差异很大，注记布局也因此呈现出多种形式。现有基于学习的注记配置方法通常采用单一模型，难以捕捉布局之间的细微差异，因而性能受限。此外，设计师常通过参考已有作品获得灵感，而现有方法通常仅将已有布局用作训练数据，难以充分利用其中蕴含的设计知识。为此，我们提出了由聚类引导的混合专家方法（MoCE），让多个专家共同细化布局特征，每个专家负责一类布局。门控函数根据表征的聚类结果，将输入样本分配给相应专家。我们据此设计了聚类引导的注记配置专家模型（LPCE）。模型中的 MoCE 层整合了多个前馈网络（FFN），每个专家由两个前馈网络组成。我们还在 LPCE 中引入检索增强策略，为每个输入样本检索并编码参考布局，从而丰富样本表征。大量实验表明，在注记配置任务中，LPCE 的定量指标和定性表现均优于多种先进的基线方法。</p><h2 id="section-2">结合检索增强的混合专家注记配置方法</h2><a class="visual" href="../../../project/LPCE/image/introduction.jpg" data-zoom aria-label="放大查看 结合检索增强的混合专家注记配置方法" style="--w:60%" id="figure-1"><img width="1713" height="1400" src="../../../project/LPCE/image/introduction.jpg" alt="结合检索增强的混合专家注记配置方法" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-4">LPCE 模型架构</h2><a class="visual" href="../../../project/LPCE/image/architecture.jpg" data-zoom aria-label="放大查看 LPCE 模型架构" style="--w:100%" id="figure-2"><img width="6914" height="1094" src="../../../project/LPCE/image/architecture.jpg" alt="LPCE 模型架构" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-6">检索增强（RA）模块架构</h2><a class="visual" href="../../../project/LPCE/image/RA.jpg" data-zoom aria-label="放大查看 检索增强（RA）模块架构" style="--w:60%" id="figure-3"><img width="3406" height="1452" src="../../../project/LPCE/image/RA.jpg" alt="检索增强（RA）模块架构" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-8">五种注记布局风格。（a）至（e）依次为单侧、双侧、三侧、四侧和沿轮廓布局</h2><a class="visual" href="../../../project/LPCE/image/style.jpg" data-zoom aria-label="放大查看 五种注记布局风格。（a）至（e）依次为单侧、双侧、三侧、四侧和沿轮廓布局" style="--w:100%" id="figure-4"><img width="5513" height="1152" src="../../../project/LPCE/image/style.jpg" alt="五种注记布局风格。（a）至（e）依次为单侧、双侧、三侧、四侧和沿轮廓布局" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-10">参考布局特征提取器架构</h2><a class="visual" href="../../../project/LPCE/image/classification.jpg" data-zoom aria-label="放大查看 参考布局特征提取器架构" style="--w:60%" id="figure-5"><img width="2763" height="902" src="../../../project/LPCE/image/classification.jpg" alt="参考布局特征提取器架构" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-12">MoCE 层架构</h2><a class="visual" href="../../../project/LPCE/image/MoCE.jpg" data-zoom aria-label="放大查看 MoCE 层架构" style="--w:50%" id="figure-6"><img width="2067" height="2219" src="../../../project/LPCE/image/MoCE.jpg" alt="MoCE 层架构" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-14">定量结果</h2><a class="visual" href="../../../project/LPCE/image/quantitative.png" data-zoom aria-label="放大查看 定量结果" style="--w:100%" id="figure-7"><img width="1952" height="432" src="../../../project/LPCE/image/quantitative.png" alt="定量结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><a class="visual" href="../../../project/LPCE/image/quantitative2.png" data-zoom aria-label="放大查看 定量结果" style="--w:45%" id="figure-8"><img width="1036" height="468" src="../../../project/LPCE/image/quantitative2.png" alt="定量结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">各方法在 SWU-AMIL 数据集上的注记布局质量与运行效率对比。质量指标包括 PCK@0.05、IoU、LV 和重叠率（Overlap，%）。粗体数字表示最优结果。</p><h2 id="section-18">定性结果</h2><a class="visual" href="../../../project/LPCE/image/visualization.jpg" data-zoom aria-label="放大查看 定性结果" style="--w:100%" id="figure-9"><img width="2995" height="2158" src="../../../project/LPCE/image/visualization.jpg" alt="定性结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><a class="visual" href="../../../project/LPCE/image/visualization2.jpg" data-zoom aria-label="放大查看 定性结果" style="--w:100%" id="figure-10"><img width="2709" height="1546" src="../../../project/LPCE/image/visualization2.jpg" alt="定性结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">AMIL 数据集及四个未见样本上的注记布局效果。</p><h2 id="section-22">用户研究</h2><a class="visual" href="../../../project/LPCE/image/user_study.png" data-zoom aria-label="放大查看 用户研究" style="--w:70%" id="figure-11"><img width="5162" height="3162" src="../../../project/LPCE/image/user_study.png" alt="用户研究" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">用户研究中的布局质量评分及其 95% 置信区间。</p><h2 id="section-25">参考文献</h2><div class="bib"><button type="button" data-copy><svg class="ico i-copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="14" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2"/></svg><span>复制 BibTeX</span></button><pre><code>@article{zhang2026mixture,
+  title={Mixture of Cluster-guided Experts for Retrieval-Augmented Label Placement},
+  author={Zhang, Pingshun and Che, Enyu and Chen, Yinan and Huang, Bingyao and Ling, Haibin and Qu, Jingwei},
+  journal={IEEE Transactions on Visualization and Computer Graphics},
+  volume={32},
+  number={1},
+  pages={418-428},
+  year={2026},
+  doi={10.1109/TVCG.2025.3642518}
+}</code></pre></div>
+    <p class="contact">如有疑问，欢迎联系瞿经纬。 <a class="email" href="mailto:qujingwei@swu.edu.cn"><svg class="ico i-mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.1"/><path d="M3 6l9 7 9-7"/></svg>qujingwei@swu.edu.cn</a></p></article></main>
+<footer class="foot">
+ <div class="wrap footin"><span>© 瞿经纬 · 西南大学　版权所有，保留所有权利。</span>
+ <a href="#top" data-top>返回顶部</a></div>
+</footer>
+<dialog id="lightbox" aria-label="图片预览"><div class="viewer"><a target="_blank" rel="noopener">查看原图</a><button autofocus type="button" aria-label="关闭"><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><img alt=""></dialog>
+</body>
 </html>

@@ -1,0 +1,65 @@
+[
+  {
+    "group": "research",
+    "pi": true,
+    "dates": "2023.08 – 2026.07",
+    "zh": "多样化应用场景下基于学习的文本注记配置方法研究",
+    "en": "Learning-Based Text Label Placement Across Diverse Application Scenarios",
+    "sourceZh": "重庆市自然科学基金面上项目",
+    "sourceEn": "General Program, Natural Science Foundation of Chongqing"
+  },
+  {
+    "group": "research",
+    "pi": true,
+    "dates": "2023.01 – 2025.12",
+    "zh": "整合对象级和场景级文本信息放置的方法研究",
+    "en": "Integrating Object-Level and Scene-Level Text Placement",
+    "sourceZh": "西南大学中央高校科研启动项目",
+    "sourceEn": "Research Start-up Grant, Fundamental Research Funds for the Central Universities, Southwest University"
+  },
+  {
+    "group": "research",
+    "pi": false,
+    "dates": "2026.01 – 2029.12",
+    "zh": "面向大规模稀疏数据的非梯度依赖联邦张量隐特征分析方法研究",
+    "en": "Gradient-Free Federated Tensor Latent Feature Analysis for Large-Scale Sparse Data",
+    "sourceZh": "国家自然科学基金面上项目",
+    "sourceEn": "General Program, National Natural Science Foundation of China"
+  },
+  {
+    "group": "research",
+    "pi": false,
+    "dates": "2025.01 – 2027.12",
+    "zh": "跨域电力流数据安全隐私计算",
+    "en": "Secure and Privacy-Preserving Computation on Cross-Domain Power Flow Data",
+    "sourceZh": "新重庆青年创新人才项目",
+    "sourceEn": "New Chongqing Young Innovative Talent Program"
+  },
+  {
+    "group": "research",
+    "pi": false,
+    "dates": "2024.10 – 2029.09",
+    "zh": "车载操作系统内核及其可信验证",
+    "en": "Automotive Operating System Kernels and Their Trustworthiness Verification",
+    "sourceZh": "重庆市重大人才计划项目子课题",
+    "sourceEn": "Subproject, Chongqing Major Talent Program"
+  },
+  {
+    "group": "industry",
+    "pi": true,
+    "dates": "2024.01 – 2024.12",
+    "zh": "鱼道监测系统",
+    "en": "Fish Passage Monitoring System",
+    "sourceZh": "技术咨询",
+    "sourceEn": "Technical consulting"
+  },
+  {
+    "group": "industry",
+    "pi": false,
+    "dates": "2026.09 – 2027.09",
+    "zh": "智能教学评价原子指标构建服务",
+    "en": "Development of Atomic Indicators for AI-Assisted Teaching Evaluation",
+    "sourceZh": "技术服务",
+    "sourceEn": "Technical services"
+  }
+]

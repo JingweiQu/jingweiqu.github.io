@@ -1,150 +1,51 @@
-<!DOCTYPE HTML>
-<!--
-	Miniport by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html lang="en">
-	<head>
-		<title>MPER</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="/assets/css/main.css" />
-		<link rel="apple-touch-icon" href="/images/swu.jpeg" />
-		<link rel="icon" href="/images/swu.ico" type="image/x-icon">
-    	<link rel="shortcut icon" href="/images/swu.ico" type="image/x-icon">
-	</head>
-	<body class="is-preload">
-
-		<!-- Nav -->
-            <nav id="nav">
-				<ul class="container">
-					<li><a href="/ch/index.html">个人主页</a></li>
-					<li><a href="/ch/publication.html">代表成果</a></li>
-					<li><a class="active" href="/ch/project.html">论文详解</a></li>
-					<li><a href="/ch/teaching.html">教学工作</a></li>
-					<li><a href="/ch/award.html">获奖情况</a></li>
-                    <li><a href="/ch/student.html">学生发展</a></li>
-                    <li><a href="/ch/service.html">学术服务</a></li>
-				</ul>
-			</nav>
-
-		<!-- Home -->
-			<article id="top" class="wrapper style1">
-				<div class="container">
-					<h1 class="project_name">Multi-Prototype-based Embedding Refinement for Medical Image Segmentation</h1>
-					<p style="text-align: center">
-						毕雅莉<sup>1</sup> &nbsp; &nbsp;
-						车恩羽<sup>1</sup> &nbsp; &nbsp;
-                        陈怡楠<sup>1</sup> &nbsp; &nbsp;
-                        何垣鹏<sup>2</sup> &nbsp; &nbsp;
-						<a href="https://jingweiqu.github.io/" target="_blank">瞿经纬</a><sup>1&lowast;</sup>
-						<br>
-						<sup>1</sup>西南大学 &nbsp; &nbsp; <sup>2</sup>北京大学
-						<br>
-						[<a href="/publication/ICASSP-2025.pdf" target="_blank">PDF</a>] &nbsp; &nbsp; [<a href="https://github.com/swu-qjw-lab/code/tree/main/MPER" target="_blank">Code</a>]
-					</p>
-					<hr>
-					<h1 class="project_item">Abstract</h1>
-					<p>
-						Medical image segmentation aims to identify anatomical structures at the voxel-level.
-						Segmentation accuracy relies on distinguishing voxel differences. Compared to advancements
-						achieved in studies of the inter-class variance, the intra-class variance receives less
-						attention. Moreover, traditional linear classifiers, limited by a single learnable weight per
-						class, struggle to capture this finer distinction. To address the above challenges, we propose
-						a Multi-Prototype-based Embedding Refinement method for semi-supervised medical image
-						segmentation. Specifically, we design a multi-prototype-based classification strategy,
-						rethinking the segmentation from the perspective of structural relationships between voxel
-						embeddings. The intra-class variations are explored by clustering voxels along the distribution
-						of multiple prototypes in each class. Next, we introduce a consistency constraint to alleviate
-						the limitation of linear classifiers. This constraint integrates different classification
-						granularities from a linear classifier and the proposed prototype-based classifier. In the
-						thorough evaluation on two popular benchmarks, our method achieves superior performance
-						compared with state-of-the-art methods.
-					</p>
-					<hr>
-
-                    <h1 class="project_item">Multi-Prototype-based Classification</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/MPER/image/introduction.jpg" width="60%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Architecture of MPER</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/MPER/image/architecture.jpg" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Quantitative Results</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/MPER/image/quantitative.png" width="55%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p>
-						Comparison of segmentation quality on the LA dataset. "Labeled" and "Unlabeled" indicate
-						the number and proportion of labeled and unlabeled samples, respectively. Values of four
-						metrics, Dice coefficient, Jaccard index, 95HD, and ASD, are reported. Numbers in bold indicate
-						the best performance.
-					</p>
-					<br>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/MPER/image/quantitative2.png" width="55%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Comparison of segmentation quality on the ACDC dataset.
-					</p>
-					<hr>
-
-					<h1 class="project_item">Qualitative Results</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/MPER/image/visualization.jpg" width="55%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						3D segmentation visualization on the LA dataset.
-					</p>
-					<br>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/MPER/image/visualization2.jpg" width="50%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						2D segmentation visualization on the ACDC dataset.
-					</p>
-					<hr>
-
-					<h1 class="project_item">Reference</h1>
-					<table>
-						<tr>
-							<td>
-								<code>
-								@inproceedings{bi2025multi, <br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; title={Multi-Prototype-based Embedding Refinement for Medical Image Segmentation},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; author={Bi, Yali and Che, Enyu and Chen, Yinan and He, Yuanpeng and Qu, Jingwei},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; booktitle={Proceedings of the IEEE International Conference on Acoustics, Speech and Signal
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Processing},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pages={1--5},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; year={2025},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; publisher={IEEE},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; address={New York}<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; doi={10.1109/ICASSP49660.2025.10889249}<br>
-								}
-								</code>
-							</td>
-						</tr>
-					</table>
-					<hr>
-					<footer>
-						<b>联系方式：</b>如有任何疑问，欢迎通过邮箱qujingwei@swu.edu.cn与瞿经纬联系。
-					</footer>
-					<hr style="margin-bottom: 0">
-				</div>
-			</article>
-
-	<!-- Scripts -->
-			<script src="/assets/js/jquery.min.js"></script>
-			<script src="/assets/js/jquery.scrolly.min.js"></script>
-			<script src="/assets/js/browser.min.js"></script>
-			<script src="/assets/js/breakpoints.min.js"></script>
-			<script src="/assets/js/util.js"></script>
-			<script src="/assets/js/main.js"></script>
-	</body>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Prototype-based Embedding Refinement for Medical Image Segmentation | 瞿经纬 · 西南大学</title>
+<meta name="description" content="Multi-Prototype-based Embedding Refinement for Medical Image Segmentation | 瞿经纬 · 西南大学">
+<link rel="alternate" hreflang="en" href="../../../project/MPER/index.html">
+<link rel="icon" href="../../../images/swu.ico">
+<link rel="apple-touch-icon" href="../../../images/swu.png">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="mast" id="top">
+ <div class="wrap bar">
+  <a class="brand" href="../../index.html"><img src="../../../images/seal.png" width="43" height="43" alt=""><span>西南大学</span></a>
+  <nav id="primary" aria-label="主导航"><a href="../../index.html">首页</a>
+<a href="../../publication.html">代表成果</a>
+<a href="../../project.html" aria-current="page">论文详解</a>
+<a href="../../funding.html">科研项目</a>
+<a href="../../teaching.html">教学工作</a>
+<a href="../../award.html">获奖情况</a>
+<a href="../../student.html">学生发展</a>
+</nav>
+  <a class="language" href="../../../project/MPER/index.html" lang="en" hreflang="en" aria-label="Switch to English"><svg class="ico i-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>English</a>
+  <button class="menu" type="button" aria-controls="primary" aria-expanded="false" aria-label="导航菜单"><svg class="ico i-menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+ </div>
+</header>
+<main id="main"><article class="wrap detail"><header class="paperhead">
+    <div class="eyebrow"><a href="../../project.html">论文详解</a> <span> / </span> ICASSP 2025</div>
+    <h1>Multi-Prototype-based Embedding Refinement for Medical Image Segmentation</h1><div class="authors"><p>毕雅莉<sup>1</sup> 车恩羽<sup>1</sup> 陈怡楠<sup>1</sup> 何垣鹏<sup>2</sup> <a href="https://jingweiqu.github.io/" target="_blank" rel="noopener">瞿经纬</a><sup>1∗</sup></p><p><sup>1</sup>西南大学 <sup>2</sup>北京大学</p></div><div class="resources"><a href="../../../publication/ICASSP-2025.pdf" target="_blank" rel="noopener"><svg class="ico i-pdf" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H5v20h14V7l-5-5Z M14 2v6h5M8.5 13h7M8.5 17h5"/></svg>PDF</a><a href="https://github.com/swu-qjw-lab/code/tree/main/MPER" target="_blank" rel="noopener"><svg class="ico i-code" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 6-6 6 6 6M16.5 6l6 6-6 6M14 3l-4 18"/></svg>代码</a></div></header><h2 id="section-0">摘要</h2><p class="summary">医学图像分割旨在体素层面识别解剖结构，分割精度取决于模型区分不同体素的能力。已有研究在刻画类间差异方面取得了较大进展，对类内差异的关注则相对较少。此外，传统线性分类器为每个类别仅学习一个权重向量，难以捕捉这类更细微的差异。为此，我们提出了一种面向半监督医学图像分割的多原型嵌入细化方法（MPER）。我们从体素嵌入之间的结构关系出发重新审视分割任务，设计了基于多原型的分类策略。该策略根据每个类别中多个原型的分布对体素进行聚类，以挖掘类内差异。随后，我们引入一致性约束，将线性分类器与所提出的原型分类器在不同粒度上的分类结果结合起来，弥补线性分类器的局限。在两个常用基准数据集上的系统评测表明，我们的方法优于现有先进方法。</p><h2 id="section-2">基于多原型的分类</h2><a class="visual" href="../../../project/MPER/image/introduction.jpg" data-zoom aria-label="放大查看 基于多原型的分类" style="--w:60%" id="figure-1"><img width="6090" height="1912" src="../../../project/MPER/image/introduction.jpg" alt="基于多原型的分类" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-4">MPER 模型架构</h2><a class="visual" href="../../../project/MPER/image/architecture.jpg" data-zoom aria-label="放大查看 MPER 模型架构" style="--w:100%" id="figure-2"><img width="5688" height="2566" src="../../../project/MPER/image/architecture.jpg" alt="MPER 模型架构" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-6">定量结果</h2><a class="visual" href="../../../project/MPER/image/quantitative.png" data-zoom aria-label="放大查看 定量结果" style="--w:55%" id="figure-3"><img width="1507" height="1163" src="../../../project/MPER/image/quantitative.png" alt="定量结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">各方法在 LA 数据集上的分割质量对比。表中“Labeled”和“Unlabeled”分别给出有标注和无标注样本的数量及占比。评测指标包括 Dice 系数、Jaccard 指数、95HD 和 ASD。粗体数字表示最优结果。</p><a class="visual" href="../../../project/MPER/image/quantitative2.png" data-zoom aria-label="放大查看 定量结果" style="--w:55%" id="figure-4"><img width="1527" height="1163" src="../../../project/MPER/image/quantitative2.png" alt="定量结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">各方法在 ACDC 数据集上的分割质量对比。</p><h2 id="section-11">定性结果</h2><a class="visual" href="../../../project/MPER/image/visualization.jpg" data-zoom aria-label="放大查看 定性结果" style="--w:55%" id="figure-5"><img width="6501" height="2654" src="../../../project/MPER/image/visualization.jpg" alt="定性结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">LA 数据集上的三维分割结果可视化。</p><a class="visual" href="../../../project/MPER/image/visualization2.jpg" data-zoom aria-label="放大查看 定性结果" style="--w:50%" id="figure-6"><img width="5706" height="3561" src="../../../project/MPER/image/visualization2.jpg" alt="定性结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">ACDC 数据集上的二维分割结果可视化。</p><h2 id="section-16">参考文献</h2><div class="bib"><button type="button" data-copy><svg class="ico i-copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="14" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2"/></svg><span>复制 BibTeX</span></button><pre><code>@inproceedings{bi2025multi,
+  title={Multi-Prototype-based Embedding Refinement for Medical Image Segmentation},
+  author={Bi, Yali and Che, Enyu and Chen, Yinan and He, Yuanpeng and Qu, Jingwei},
+  booktitle={Proceedings of the IEEE International Conference on Acoustics, Speech and Signal Processing},
+  pages={1--5},
+  year={2025},
+  publisher={IEEE},
+  address={New York},
+  doi={10.1109/ICASSP49660.2025.10889249}
+}</code></pre></div>
+    <p class="contact">如有疑问，欢迎联系瞿经纬。 <a class="email" href="mailto:qujingwei@swu.edu.cn"><svg class="ico i-mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.1"/><path d="M3 6l9 7 9-7"/></svg>qujingwei@swu.edu.cn</a></p></article></main>
+<footer class="foot">
+ <div class="wrap footin"><span>© 瞿经纬 · 西南大学　版权所有，保留所有权利。</span>
+ <a href="#top" data-top>返回顶部</a></div>
+</footer>
+<dialog id="lightbox" aria-label="图片预览"><div class="viewer"><a target="_blank" rel="noopener">查看原图</a><button autofocus type="button" aria-label="关闭"><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><img alt=""></dialog>
+</body>
 </html>

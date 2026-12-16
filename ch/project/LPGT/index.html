@@ -1,166 +1,51 @@
-<!DOCTYPE HTML>
-<!--
-	Miniport by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html lang="en">
-	<head>
-		<title>LPGT</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="/assets/css/main.css" />
-		<link rel="apple-touch-icon" href="/images/swu.jpeg" />
-		<link rel="icon" href="/images/swu.ico" type="image/x-icon">
-    	<link rel="shortcut icon" href="/images/swu.ico" type="image/x-icon">
-	</head>
-	<body class="is-preload">
-
-		<!-- Nav -->
-			<nav id="nav">
-				<ul class="container">
-					<li><a href="/ch/index.html">个人主页</a></li>
-					<li><a href="/ch/publication.html">代表成果</a></li>
-					<li><a class="active" href="/ch/project.html">论文详解</a></li>
-					<li><a href="/ch/teaching.html">教学工作</a></li>
-					<li><a href="/ch/award.html">获奖情况</a></li>
-                    <li><a href="/ch/student.html">学生发展</a></li>
-                    <li><a href="/ch/service.html">学术服务</a></li>
-				</ul>
-			</nav>
-
-		<!-- Home -->
-			<article id="top" class="wrapper style1">
-				<div class="container">
-					<h1 class="project_name">Graph Transformer for Label Placement</h1>
-					<p style="text-align: center">
-						<a href="https://jingweiqu.github.io/" target="_blank">瞿经纬</a><sup>1</sup> &nbsp; &nbsp;
-                        张平顺<sup>1</sup> &nbsp; &nbsp;
-                        车恩羽<sup>1</sup> &nbsp; &nbsp;
-                        陈怡楠<sup>1</sup> &nbsp; &nbsp;
-						<a href="https://en.westlake.edu.cn/faculty/haibin-ling.html" target="_blank">凌海滨</a><sup>2&lowast;</sup>
-						<br>
-						<sup>1</sup>西南大学 &nbsp; &nbsp; <sup>2</sup>纽约州立大学石溪分校
-						<br>
-						[<a href="/publication/VIS-2024.pdf" target="_blank">PDF</a>] &nbsp; &nbsp;
-						[<a href="https://github.com/swu-qjw-lab/code/tree/main/LPGT" target="_blank">Code</a>] &nbsp; &nbsp;
-						[<a href="https://higa.teracloud.jp/share/11e16e39781d2703" target="_blank">Data</a>]
-					</p>
-					<hr>
-					<h1 class="project_item">Abstract</h1>
-					<p>
-						Placing text labels is a common way to explain key elements in a given scene. Given a graphic
-                        input and original label information, how to place labels to meet both geometric and aesthetic
-                        requirements is an open challenging problem. Geometry-wise, traditional rule-driven solutions
-                        struggle to capture the complex interactions between labels, let alone consider
-                        graphical/appearance content. In terms of aesthetics, training/evaluation data ideally require
-                        nontrivial effort and expertise in design, thus resulting in a lack of decent datasets for
-                        learning-based methods. To address the above challenges, we formulate the task with a graph
-                        representation, where nodes correspond to labels and edges to interactions between labels, and
-                        treat label placement as a node position prediction problem. With this novel representation,
-                        we design a Label Placement Graph Transformer (LPGT) to predict label positions. Specifically,
-                        edge-level attention, conditioned on node representations, is introduced to reveal potential
-                        relationships between labels. To integrate graphic/image information, we design a feature
-                        aligning strategy that extracts deep features for nodes and edges efficiently. Next, to address
-                        the dataset issue, we collect commercial illustrations with professionally designed label
-                        layouts from household appliance manuals, and annotate them with useful information to create
-                        a novel dataset named the Appliance Manual Illustration Labels (AMIL) dataset. In the thorough
-                        evaluation on AMIL, our LPGT solution achieves promising label placement performance compared
-                        with popular baselines.
-					</p>
-					<hr>
-
-					<h1 class="project_item">GNN-driven label placement</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPGT/image/introduction.jpg" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Architecture of LPGT</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPGT/image/architecture.jpg" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">The k-th GNN module</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPGT/image/GNN.jpg" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">An illustration with its annotations</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPGT/image/sample.jpg" width="50%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Data statistics of <a href="https://higa.teracloud.jp/share/11e16e39781d2703" target="_blank">the AMIL dataset</a></h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPGT/image/dataset.png" width="50%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Quantitative Results</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPGT/image/quantitative.png" alt=""/>
-					</span>
-					<p>
-						Comparison of label layout quality PCK@0.05 (%) and efficiency on the AMIL dataset. Numbers in
-						bold indicate the best performance.
-					</p>
-					<hr>
-
-					<h1 class="project_item">Qualitative Results</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="/project/LPGT/image/visualization.jpg" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Qualitative results on the AMIL dataset.
-					</p>
-					<hr>
-
-					<h1 class="project_item">User Study</h1>
-					<span style="margin-left: auto;margin-right: auto" >
-						<img src="/project/LPGT/image/user_study.png" width="70%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Results of the user study: quality scores with 95% confidence intervals.
-					</p>
-					<hr>
-
-					<h1 class="project_item">Reference</h1>
-					<table>
-						<tr>
-							<td>
-								<code>
-								@article{qu2025graph, <br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; title={Graph Transformer for Label Placement},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; author={Qu, Jingwei and Zhang, Pingshun and Che, Enyu and Chen, Yinan and Ling, Haibin},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; journal={IEEE Transactions on Visualization and Computer Graphics},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; volume={31},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; number={1},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pages={1257-1267},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; year={2025},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; doi={10.1109/TVCG.2024.3456141}<br>
-								}
-								</code>
-							</td>
-						</tr>
-					</table>
-					<hr>
-					<footer>
-						<b>联系方式：</b>如有任何疑问，欢迎通过邮箱qujingwei@swu.edu.cn与瞿经纬联系。
-					</footer>
-					<hr style="margin-bottom: 0">
-				</div>
-			</article>
-
-	<!-- Scripts -->
-			<script src="/assets/js/jquery.min.js"></script>
-			<script src="/assets/js/jquery.scrolly.min.js"></script>
-			<script src="/assets/js/browser.min.js"></script>
-			<script src="/assets/js/breakpoints.min.js"></script>
-			<script src="/assets/js/util.js"></script>
-			<script src="/assets/js/main.js"></script>
-	</body>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graph Transformer for Label Placement | 瞿经纬 · 西南大学</title>
+<meta name="description" content="Graph Transformer for Label Placement | 瞿经纬 · 西南大学">
+<link rel="alternate" hreflang="en" href="../../../project/LPGT/index.html">
+<link rel="icon" href="../../../images/swu.ico">
+<link rel="apple-touch-icon" href="../../../images/swu.png">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="mast" id="top">
+ <div class="wrap bar">
+  <a class="brand" href="../../index.html"><img src="../../../images/seal.png" width="43" height="43" alt=""><span>西南大学</span></a>
+  <nav id="primary" aria-label="主导航"><a href="../../index.html">首页</a>
+<a href="../../publication.html">代表成果</a>
+<a href="../../project.html" aria-current="page">论文详解</a>
+<a href="../../funding.html">科研项目</a>
+<a href="../../teaching.html">教学工作</a>
+<a href="../../award.html">获奖情况</a>
+<a href="../../student.html">学生发展</a>
+</nav>
+  <a class="language" href="../../../project/LPGT/index.html" lang="en" hreflang="en" aria-label="Switch to English"><svg class="ico i-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>English</a>
+  <button class="menu" type="button" aria-controls="primary" aria-expanded="false" aria-label="导航菜单"><svg class="ico i-menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+ </div>
+</header>
+<main id="main"><article class="wrap detail"><header class="paperhead">
+    <div class="eyebrow"><a href="../../project.html">论文详解</a> <span> / </span> IEEE VIS 2024 · TVCG</div>
+    <h1>Graph Transformer for Label Placement</h1><div class="authors"><p><a href="https://jingweiqu.github.io/" target="_blank" rel="noopener">瞿经纬</a><sup>1</sup> 张平顺<sup>1</sup> 车恩羽<sup>1</sup> 陈怡楠<sup>1</sup> <a href="https://en.westlake.edu.cn/faculty/haibin-ling.html" target="_blank" rel="noopener">凌海滨</a><sup>2∗</sup></p><p><sup>1</sup>西南大学 <sup>2</sup>纽约州立大学石溪分校</p></div><div class="resources"><a href="../../../publication/VIS-2024.pdf" target="_blank" rel="noopener"><svg class="ico i-pdf" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H5v20h14V7l-5-5Z M14 2v6h5M8.5 13h7M8.5 17h5"/></svg>PDF</a><a href="https://github.com/swu-qjw-lab/code/tree/main/LPGT" target="_blank" rel="noopener"><svg class="ico i-code" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 6-6 6 6 6M16.5 6l6 6-6 6M14 3l-4 18"/></svg>代码</a><a href="https://higa.teracloud.jp/share/11e16e39781d2703" target="_blank" rel="noopener"><svg class="ico i-link" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 13.5a4.5 4.5 0 0 0 6.4-.2l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.8 1.8M13.5 10.5a4.5 4.5 0 0 0-6.4.2l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.8-1.8"/></svg>数据集</a></div></header><h2 id="section-0">摘要</h2><p class="summary">为场景中的关键元素添加文本注记，是解释这些元素的常用方式。给定图形和原始注记信息，如何配置注记以同时满足几何与审美要求，仍是一个有待解决的难题。在几何方面，传统的规则驱动方法难以刻画注记之间复杂的相互作用，也难以兼顾图形内容和视觉外观。在审美方面，制作高质量的训练和评测数据需要投入大量精力和专业设计知识，因此基于学习的方法缺少合适的数据集。为解决这些问题，我们将注记配置任务表示为图，用节点表示注记，用边表示注记间的相互作用，从而将注记配置转化为节点位置预测问题。基于这一表示，我们设计了用于预测注记位置的图 Transformer 模型（LPGT）。具体而言，我们以节点表征为条件引入边级注意力，挖掘注记之间的潜在关系。为融入图形和图像信息，我们设计了一种特征对齐策略，高效提取节点和边的深层特征。为解决数据集不足的问题，我们从家电说明书中收集了由专业人员设计注记布局的商业插图，并对相关信息进行标注，构建了家电说明书插图注记数据集（Appliance Manual Illustration Labels，AMIL）。在 AMIL 上的系统评测表明，与常用基线方法相比，LPGT 取得了良好的注记配置效果。</p><h2 id="section-2">基于图神经网络的注记配置</h2><a class="visual" href="../../../project/LPGT/image/introduction.jpg" data-zoom aria-label="放大查看 基于图神经网络的注记配置" style="--w:100%" id="figure-1"><img width="6916" height="986" src="../../../project/LPGT/image/introduction.jpg" alt="基于图神经网络的注记配置" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-4">LPGT 模型架构</h2><a class="visual" href="../../../project/LPGT/image/architecture.jpg" data-zoom aria-label="放大查看 LPGT 模型架构" style="--w:100%" id="figure-2"><img width="6424" height="2608" src="../../../project/LPGT/image/architecture.jpg" alt="LPGT 模型架构" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-6">第 k 个图神经网络模块</h2><a class="visual" href="../../../project/LPGT/image/GNN.jpg" data-zoom aria-label="放大查看 第 k 个图神经网络模块" style="--w:100%" id="figure-3"><img width="6829" height="994" src="../../../project/LPGT/image/GNN.jpg" alt="第 k 个图神经网络模块" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-8">插图及其标注示例</h2><a class="visual" href="../../../project/LPGT/image/sample.jpg" data-zoom aria-label="放大查看 插图及其标注示例" style="--w:50%" id="figure-4"><img width="924" height="461" src="../../../project/LPGT/image/sample.jpg" alt="插图及其标注示例" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-10"><a href="https://higa.teracloud.jp/share/11e16e39781d2703" target="_blank" rel="noopener">AMIL 数据集统计</a></h2><a class="visual" href="../../../project/LPGT/image/dataset.png" data-zoom aria-label="放大查看 AMIL 数据集统计" style="--w:50%" id="figure-5"><img width="2271" height="1149" src="../../../project/LPGT/image/dataset.png" alt="AMIL 数据集统计" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-12">定量结果</h2><a class="visual" href="../../../project/LPGT/image/quantitative.png" data-zoom aria-label="放大查看 定量结果" style="--w:100%" id="figure-6"><img width="3041" height="765" src="../../../project/LPGT/image/quantitative.png" alt="定量结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">各方法在 AMIL 数据集上的注记布局质量（PCK@0.05，%）与运行效率对比。粗体数字表示最优结果。</p><h2 id="section-15">定性结果</h2><a class="visual" href="../../../project/LPGT/image/visualization.jpg" data-zoom aria-label="放大查看 定性结果" style="--w:100%" id="figure-7"><img width="3818" height="2206" src="../../../project/LPGT/image/visualization.jpg" alt="定性结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">AMIL 数据集上的注记布局效果。</p><h2 id="section-18">用户研究</h2><a class="visual" href="../../../project/LPGT/image/user_study.png" data-zoom aria-label="放大查看 用户研究" style="--w:70%" id="figure-8"><img width="2278" height="1664" src="../../../project/LPGT/image/user_study.png" alt="用户研究" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">用户研究中的布局质量评分及其 95% 置信区间。</p><h2 id="section-21">参考文献</h2><div class="bib"><button type="button" data-copy><svg class="ico i-copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="14" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2"/></svg><span>复制 BibTeX</span></button><pre><code>@article{qu2025graph,
+  title={Graph Transformer for Label Placement},
+  author={Qu, Jingwei and Zhang, Pingshun and Che, Enyu and Chen, Yinan and Ling, Haibin},
+  journal={IEEE Transactions on Visualization and Computer Graphics},
+  volume={31},
+  number={1},
+  pages={1257-1267},
+  year={2025},
+  doi={10.1109/TVCG.2024.3456141}
+}</code></pre></div>
+    <p class="contact">如有疑问，欢迎联系瞿经纬。 <a class="email" href="mailto:qujingwei@swu.edu.cn"><svg class="ico i-mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.1"/><path d="M3 6l9 7 9-7"/></svg>qujingwei@swu.edu.cn</a></p></article></main>
+<footer class="foot">
+ <div class="wrap footin"><span>© 瞿经纬 · 西南大学　版权所有，保留所有权利。</span>
+ <a href="#top" data-top>返回顶部</a></div>
+</footer>
+<dialog id="lightbox" aria-label="图片预览"><div class="viewer"><a target="_blank" rel="noopener">查看原图</a><button autofocus type="button" aria-label="关闭"><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><img alt=""></dialog>
+</body>
 </html>

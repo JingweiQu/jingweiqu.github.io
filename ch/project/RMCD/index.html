@@ -1,177 +1,50 @@
-<!DOCTYPE HTML>
-<!--
-	Miniport by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html lang="en">
-	<head>
-		<title>MPER</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="/assets/css/main.css" />
-		<link rel="apple-touch-icon" href="/images/swu.jpeg" />
-		<link rel="icon" href="/images/swu.ico" type="image/x-icon">
-    	<link rel="shortcut icon" href="/images/swu.ico" type="image/x-icon">
-        <script>
-            window.MathJax = {
-              tex: {
-                inlineMath: [['$', '$'], ['\\(', '\\)']]
-              }
-            };
-        </script>
-        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
-	</head>
-	<body class="is-preload">
-
-		<!-- Nav -->
-            <nav id="nav">
-				<ul class="container">
-					<li><a href="/ch/index.html">个人主页</a></li>
-					<li><a href="/ch/publication.html">代表成果</a></li>
-					<li><a class="active" href="/ch/project.html">论文详解</a></li>
-					<li><a href="/ch/teaching.html">教学工作</a></li>
-					<li><a href="/ch/award.html">获奖情况</a></li>
-                    <li><a href="/ch/student.html">学生发展</a></li>
-                    <li><a href="/ch/service.html">学术服务</a></li>
-				</ul>
-			</nav>
-
-		<!-- Home -->
-			<article id="top" class="wrapper style1">
-				<div class="container">
-					<h1 class="project_name">Relation-Aware Graph Learning with Mixture-of-Experts Prediction for Cognitive Diagnosis</h1>
-					<p style="text-align: center">
-						<a href="https://jingweiqu.github.io/" target="_blank">瞿经纬</a><sup>1</sup> &nbsp; &nbsp;
-						张铭泽<sup>1</sup> &nbsp; &nbsp;
-                        张平顺<sup>1</sup> &nbsp; &nbsp;
-                        陶丽<sup>1</sup> &nbsp; &nbsp;
-						王英<sup>1</sup> &nbsp; &nbsp;
-						杨照芳<sup>1</sup> &nbsp; &nbsp;
-                        <a href="https://en.westlake.edu.cn/faculty/haibin-ling.html" target="_blank">凌海滨</a><sup>2</sup>
-						<br>
-						<sup>1</sup>西南大学 &nbsp; &nbsp; <sup>2</sup>西湖大学
-						<br>
-                        [<a href="/publication/IJCAI-2026.pdf" target="_blank">PDF</a>] &nbsp; &nbsp;
-						[<a href="https://github.com/swu-qjw-lab/code/tree/main/RMCD" target="_blank">Code</a>]
-					</p>
-					<hr>
-					<h1 class="project_item">Abstract</h1>
-					<p>
-						Cognitive diagnosis aims to infer students’ concept-level mastery from their exercise response logs and exercise-concept associations. Fully leveraging holistic heterogeneous relations and modeling the substantial variations in student mastery and exercise difficulty remain challenging, especially when prediction relies on a single predictor. To address these challenges, we propose RMCD, a unified cognitive diagnosis model that integrates relation-aware graph learning with Mixture-of-Experts (MoE) prediction. RMCD constructs a heterogeneous relational graph over students, exercises, and concepts with multiple relation types, and employs a relation-aware graph encoder that learns node and edge representations simultaneously. The encoder further derives relation-strength vectors from student-concept and exercise-concept edges to differentiate relation effects and refine node representations, enabling effective relation learning. On top of the learned representations, RMCD introduces an MoE-based prediction head that adaptively combines multiple expert predictors conditioned on the three-entity representations, thereby capturing diverse mastery-difficulty discrepancies and alleviating the limitation of a unified predictor. Extensive experiments on benchmark datasets demonstrate that RMCD consistently outperforms state-of-the-art cognitive diagnosis methods.
-					</p>
-					<hr>
-
-					<h1 class="project_item">Conceptual illustration of RMCD</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="/project/RMCD/image/introduction.jpg" width="80%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-                    <h1 class="project_item">Architecture of RMCD</h1>
-                    <span style="margin-left: auto;margin-right: auto">
-						<img src="/project/RMCD/image/architecture.jpg" width="100%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Quantitative Results</h1>
-                    <span style="margin-left: auto;margin-right: auto">
-						<img src="/project/RMCD/image/quantitative.png" width="100%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p>
-						Comparison of cognitive diagnosis performance on the ASSIST17, ASSIST09, and Junyi datasets. All metrics are reported in %; lower RMSE and higher ACC/AUC are better. Numbers in bold indicate the best performance.
-					</p>
-					<hr>
-
-					<h1 class="project_item">Ablation Study</h1>
-                    <span style="margin-left: auto;margin-right: auto">
-						<img src="/project/RMCD/image/metrics_3x3.jpg" width="70%" style="margin: auto; display: block" alt=""/>
-					</span>
-                    <p style="text-align: center">
-						Ablation study of the MoE head and the regularizer \(\mathcal{L}_r\).
-					</p>
-					<br>
-
-                    <span style="margin-left: auto;margin-right: auto">
-						<img src="/project/RMCD/image/ablation1.png" width="60%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Ablation study of the relation-aware graph encoder depth on ASSIST17 (w/o MoE).
-					</p>
-                    <br>
-
-                    <span style="margin-left: auto;margin-right: auto">
-						<img src="/project/RMCD/image/ablation2.png" width="60%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Ablation study of the sub-layer roles on ASSIST17.
-					</p>
-                    <br>
-
-                    <span style="margin-left: auto;margin-right: auto">
-						<img src="/project/RMCD/image/ablation3.png" width="60%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Ablation study of the sub-layer order on ASSIST17.
-					</p>
-                    <br>
-
-                    <span style="margin-left: auto;margin-right: auto">
-						<img src="/project/RMCD/image/ablation4.png" width="60%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Ablation study of the gating input on ASSIST17.
-					</p>
-                    <br>
-
-                    <span style="margin-left: auto;margin-right: auto">
-						<img src="/project/RMCD/image/auc_three_subplots.jpg" width="100%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Ablation study of the key hyperparameters \(n_l\), \(\lambda\), and \(n_e\).
-					</p>
-                    <br>
-
-                    <span style="margin-left: auto;margin-right: auto">
-						<img src="/project/RMCD/image/ablation5.png" width="60%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<p style="text-align: center">
-						Efficiency comparison between baselines and RMCD with different numbers of experts on ASSIST09.
-					</p>
-					<hr>
-
-					<h1 class="project_item">Reference</h1>
-					<table>
-						<tr>
-							<td>
-								<code>
-								@inproceedings{qu2026relation, <br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; title={Relation-Aware Graph Learning with Mixture-of-Experts Prediction for Cognitive Diagnosis},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; author={Qu, Jingwei and Zhang, Mingze and Zhang, Pingshun and Tao, Li and Wang, Ying and Yang, Zhaofang and Ling, Haibin},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; booktitle={Proceedings of the International Joint Conference on Artificial Intelligence},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pages={2997--3005},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; year={2026}<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; publisher={IJCAI},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; doi={10.24963/ijcai.2026/333}<br>
-								}
-								</code>
-							</td>
-						</tr>
-					</table>
-					<hr>
-					<footer>
-						<b>联系方式：</b>如有任何疑问，欢迎通过邮箱qujingwei@swu.edu.cn与瞿经纬联系。
-					</footer>
-					<hr style="margin-bottom: 0">
-				</div>
-			</article>
-
-	<!-- Scripts -->
-			<script src="/assets/js/jquery.min.js"></script>
-			<script src="/assets/js/jquery.scrolly.min.js"></script>
-			<script src="/assets/js/browser.min.js"></script>
-			<script src="/assets/js/breakpoints.min.js"></script>
-			<script src="/assets/js/util.js"></script>
-			<script src="/assets/js/main.js"></script>
-	</body>
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relation-Aware Graph Learning with Mixture-of-Experts Prediction for Cognitive Diagnosis | 瞿经纬 · 西南大学</title>
+<meta name="description" content="Relation-Aware Graph Learning with Mixture-of-Experts Prediction for Cognitive Diagnosis | 瞿经纬 · 西南大学">
+<link rel="alternate" hreflang="en" href="../../../project/RMCD/index.html">
+<link rel="icon" href="../../../images/swu.ico">
+<link rel="apple-touch-icon" href="../../../images/swu.png">
+<link rel="stylesheet" href="../../../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../../../assets/site.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">跳到正文</a>
+<header class="mast" id="top">
+ <div class="wrap bar">
+  <a class="brand" href="../../index.html"><img src="../../../images/seal.png" width="43" height="43" alt=""><span>西南大学</span></a>
+  <nav id="primary" aria-label="主导航"><a href="../../index.html">首页</a>
+<a href="../../publication.html">代表成果</a>
+<a href="../../project.html" aria-current="page">论文详解</a>
+<a href="../../funding.html">科研项目</a>
+<a href="../../teaching.html">教学工作</a>
+<a href="../../award.html">获奖情况</a>
+<a href="../../student.html">学生发展</a>
+</nav>
+  <a class="language" href="../../../project/RMCD/index.html" lang="en" hreflang="en" aria-label="Switch to English"><svg class="ico i-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>English</a>
+  <button class="menu" type="button" aria-controls="primary" aria-expanded="false" aria-label="导航菜单"><svg class="ico i-menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+ </div>
+</header>
+<main id="main"><article class="wrap detail"><header class="paperhead">
+    <div class="eyebrow"><a href="../../project.html">论文详解</a> <span> / </span> IJCAI 2026</div>
+    <h1>Relation-Aware Graph Learning with Mixture-of-Experts Prediction for Cognitive Diagnosis</h1><div class="authors"><p><a href="https://jingweiqu.github.io/" target="_blank" rel="noopener">瞿经纬</a><sup>1</sup> 张铭泽<sup>1</sup> 张平顺<sup>1</sup> 陶丽<sup>1</sup> 王英<sup>1</sup> 杨照芳<sup>1</sup> <a href="https://en.westlake.edu.cn/faculty/haibin-ling.html" target="_blank" rel="noopener">凌海滨</a><sup>2</sup></p><p><sup>1</sup>西南大学 <sup>2</sup>西湖大学</p></div><div class="resources"><a href="../../../publication/IJCAI-2026.pdf" target="_blank" rel="noopener"><svg class="ico i-pdf" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H5v20h14V7l-5-5Z M14 2v6h5M8.5 13h7M8.5 17h5"/></svg>PDF</a><a href="https://github.com/swu-qjw-lab/code/tree/main/RMCD" target="_blank" rel="noopener"><svg class="ico i-code" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 6-6 6 6 6M16.5 6l6 6-6 6M14 3l-4 18"/></svg>代码</a></div></header><h2 id="section-0">摘要</h2><p class="summary">认知诊断旨在根据学生的习题作答记录及习题与知识点的关联，推断学生对各知识点的掌握程度。如何充分利用各类实体间的异质关系，并刻画学生掌握程度和习题难度的显著差异，仍是具有挑战性的问题，尤其是在仅使用单一预测器时。为此，我们提出了将关系感知图学习与混合专家（MoE）预测相结合的统一认知诊断模型 RMCD。该模型以学生、习题和知识点为节点，构建包含多种关系的异质图，并通过关系感知图编码器同时学习节点和边的表征。编码器进一步从学生与知识点、习题与知识点之间的边提取关系强度向量，区分不同关系的影响，并据此细化节点表征，从而有效学习实体间的关系。在此基础上，RMCD 引入混合专家预测头，根据三类实体的表征自适应地组合多个专家预测器，刻画学生掌握程度与习题难度之间的多种差异，缓解单一预测器的局限。多个基准数据集上的大量实验表明，RMCD 的表现稳定优于现有先进认知诊断方法。</p><h2 id="section-2">RMCD 原理示意图</h2><a class="visual" href="../../../project/RMCD/image/introduction.jpg" data-zoom aria-label="放大查看 RMCD 原理示意图" style="--w:80%" id="figure-1"><img width="2252" height="1310" src="../../../project/RMCD/image/introduction.jpg" alt="RMCD 原理示意图" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-4">RMCD 模型架构</h2><a class="visual" href="../../../project/RMCD/image/architecture.jpg" data-zoom aria-label="放大查看 RMCD 模型架构" style="--w:100%" id="figure-2"><img width="6683" height="3399" src="../../../project/RMCD/image/architecture.jpg" alt="RMCD 模型架构" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-6">定量结果</h2><a class="visual" href="../../../project/RMCD/image/quantitative.png" data-zoom aria-label="放大查看 定量结果" style="--w:100%" id="figure-3"><img width="2114" height="438" src="../../../project/RMCD/image/quantitative.png" alt="定量结果" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">各方法在 ASSIST17、ASSIST09 和 Junyi 数据集上的认知诊断性能对比。所有指标均以百分比表示。RMSE 越低越好，ACC 和 AUC 越高越好。粗体数字表示最优结果。</p><h2 id="section-9">消融实验</h2><a class="visual" href="../../../project/RMCD/image/metrics_3x3.jpg" data-zoom aria-label="放大查看 消融实验" style="--w:70%" id="figure-4"><img width="1542" height="828" src="../../../project/RMCD/image/metrics_3x3.jpg" alt="消融实验" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">混合专家预测头与正则项 ℒ<sub>r</sub> 的消融实验。</p><a class="visual" href="../../../project/RMCD/image/ablation1.png" data-zoom aria-label="放大查看 消融实验" style="--w:60%" id="figure-5"><img width="902" height="220" src="../../../project/RMCD/image/ablation1.png" alt="消融实验" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">在 ASSIST17 上分析关系感知图编码器深度的影响，实验中未使用混合专家预测头。</p><a class="visual" href="../../../project/RMCD/image/ablation2.png" data-zoom aria-label="放大查看 消融实验" style="--w:60%" id="figure-6"><img width="956" height="426" src="../../../project/RMCD/image/ablation2.png" alt="消融实验" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">在 ASSIST17 上分析各子层的作用。</p><a class="visual" href="../../../project/RMCD/image/ablation3.png" data-zoom aria-label="放大查看 消融实验" style="--w:60%" id="figure-7"><img width="994" height="344" src="../../../project/RMCD/image/ablation3.png" alt="消融实验" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">在 ASSIST17 上分析子层排列顺序的影响。</p><a class="visual" href="../../../project/RMCD/image/ablation4.png" data-zoom aria-label="放大查看 消融实验" style="--w:60%" id="figure-8"><img width="992" height="386" src="../../../project/RMCD/image/ablation4.png" alt="消融实验" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">在 ASSIST17 上分析门控输入的影响。</p><a class="visual" href="../../../project/RMCD/image/auc_three_subplots.jpg" data-zoom aria-label="放大查看 消融实验" style="--w:100%" id="figure-9"><img width="4146" height="1111" src="../../../project/RMCD/image/auc_three_subplots.jpg" alt="消融实验" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">关键超参数 n<sub>l</sub>、λ 和 n<sub>e</sub> 的消融实验。</p><a class="visual" href="../../../project/RMCD/image/ablation5.png" data-zoom aria-label="放大查看 消融实验" style="--w:60%" id="figure-10"><img width="1024" height="186" src="../../../project/RMCD/image/ablation5.png" alt="消融实验" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><p class="caption">在 ASSIST09 上比较基线方法与不同专家数量下 RMCD 的运行效率。</p><h2 id="section-24">参考文献</h2><div class="bib"><button type="button" data-copy><svg class="ico i-copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="14" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2"/></svg><span>复制 BibTeX</span></button><pre><code>@inproceedings{qu2026relation,
+  title={Relation-Aware Graph Learning with Mixture-of-Experts Prediction for Cognitive Diagnosis},
+  author={Qu, Jingwei and Zhang, Mingze and Zhang, Pingshun and Tao, Li and Wang, Ying and Yang, Zhaofang and Ling, Haibin},
+  booktitle={Proceedings of the International Joint Conference on Artificial Intelligence},
+  pages={2997--3005},
+  year={2026},
+  publisher={IJCAI},
+  doi={10.24963/ijcai.2026/333}
+}</code></pre></div>
+    <p class="contact">如有疑问，欢迎联系瞿经纬。 <a class="email" href="mailto:qujingwei@swu.edu.cn"><svg class="ico i-mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.1"/><path d="M3 6l9 7 9-7"/></svg>qujingwei@swu.edu.cn</a></p></article></main>
+<footer class="foot">
+ <div class="wrap footin"><span>© 瞿经纬 · 西南大学　版权所有，保留所有权利。</span>
+ <a href="#top" data-top>返回顶部</a></div>
+</footer>
+<dialog id="lightbox" aria-label="图片预览"><div class="viewer"><a target="_blank" rel="noopener">查看原图</a><button autofocus type="button" aria-label="关闭"><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><img alt=""></dialog>
+</body>
 </html>

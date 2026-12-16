@@ -1,0 +1,254 @@
+{
+  "current": [
+    {
+      "year": "2026",
+      "zh": "吴进奥",
+      "en": "Jin’ao Wu",
+      "email": ""
+    },
+    {
+      "year": "2026",
+      "zh": "杨梦洁",
+      "en": "Mengjie Yang",
+      "email": ""
+    },
+    {
+      "year": "2026",
+      "zh": "黄磊",
+      "en": "Lei Huang",
+      "email": ""
+    },
+    {
+      "year": "2025",
+      "zh": "张铭泽",
+      "en": "Mingze Zhang",
+      "email": ""
+    },
+    {
+      "year": "2025",
+      "zh": "李舒妤",
+      "en": "Shuyu Li",
+      "email": ""
+    },
+    {
+      "year": "2025",
+      "zh": "顾亚东",
+      "en": "Yadong Gu",
+      "email": ""
+    },
+    {
+      "year": "2025",
+      "zh": "刘荣华",
+      "en": "Ronghua Liu",
+      "email": ""
+    },
+    {
+      "year": "2024",
+      "zh": "张平顺",
+      "en": "Pingshun Zhang",
+      "email": "z2211973606@email.swu.edu.cn"
+    }
+  ],
+  "alumni": [
+    {
+      "year": "2027",
+      "level": "undergraduate",
+      "zh": "杨弘毅（计算机科学与技术）保研 中国人民大学",
+      "en": "Hongyi Yang (Computer Science and Technology) — Renmin University of China (graduate admission by recommendation)"
+    },
+    {
+      "year": "2026",
+      "level": "undergraduate",
+      "zh": "吴进奥（软件工程）保研 西南大学",
+      "en": "Jin’ao Wu (Software Engineering) — Southwest University (graduate admission by recommendation)"
+    },
+    {
+      "year": "2026",
+      "level": "undergraduate",
+      "zh": "毕雅莉（软件工程）保研 中国科学技术大学",
+      "en": "Yali Bi (Software Engineering) — University of Science and Technology of China (graduate admission by recommendation)"
+    },
+    {
+      "year": "2026",
+      "level": "undergraduate",
+      "zh": "李敏怡（软件工程）保研 西北工业大学",
+      "en": "Minyi Li (Software Engineering) — Northwestern Polytechnical University (graduate admission by recommendation)"
+    },
+    {
+      "year": "2026",
+      "level": "undergraduate",
+      "zh": "彭子曦（计算机科学与技术）深造 奥克兰大学（University of Auckland）",
+      "en": "Zixi Peng (Computer Science and Technology) — University of Auckland (further study)"
+    },
+    {
+      "year": "2026",
+      "level": "undergraduate",
+      "zh": "时泰龙（计算机科学与技术）深造 奥克兰大学（University of Auckland）",
+      "en": "Tailong Shi (Computer Science and Technology) — University of Auckland (further study)"
+    },
+    {
+      "year": "2026",
+      "level": "undergraduate",
+      "zh": "巫一凡（计算机科学与技术）美团",
+      "en": "Yifan Wu (Computer Science and Technology) — Meituan"
+    },
+    {
+      "year": "2026",
+      "level": "undergraduate",
+      "zh": "岳晴天（计算机科学与技术）创业",
+      "en": "Qingtian Yue (Computer Science and Technology) — Entrepreneurship"
+    },
+    {
+      "year": "2025",
+      "level": "undergraduate",
+      "zh": "陈怡楠（计算机科学与技术）保研 浙江大学",
+      "en": "Yinan Chen (Computer Science and Technology) — Zhejiang University (graduate admission by recommendation)"
+    },
+    {
+      "year": "2025",
+      "level": "undergraduate",
+      "zh": "李宇翔（计算机科学与技术）保研 电子科技大学",
+      "en": "Yuxiang Li (Computer Science and Technology) — University of Electronic Science and Technology of China (graduate admission by recommendation)"
+    },
+    {
+      "year": "2024",
+      "level": "undergraduate",
+      "zh": "张平顺（计算机科学与技术）保研 西南大学",
+      "en": "Pingshun Zhang (Computer Science and Technology) — Southwest University (graduate admission by recommendation)"
+    }
+  ],
+  "awards": [
+    {
+      "year": "2026",
+      "level": "graduate",
+      "zh": "第二十三届中国研究生数学建模竞赛二等奖：张铭泽",
+      "en": "Second Prize, 23rd China Graduate Mathematical Contest in Modeling — Mingze Zhang"
+    },
+    {
+      "year": "2026",
+      "level": "graduate",
+      "zh": "第二十三届中国研究生数学建模竞赛三等奖：杨梦洁",
+      "en": "Third Prize, 23rd China Graduate Mathematical Contest in Modeling — Mengjie Yang"
+    },
+    {
+      "year": "2026",
+      "level": "undergraduate",
+      "zh": "全国大学生数学建模竞赛一等奖：薛伊涵",
+      "en": "First Prize, China Undergraduate Mathematical Contest in Modeling — Yihan Xue"
+    },
+    {
+      "year": "2026",
+      "level": "undergraduate",
+      "zh": "全国大学生数学建模竞赛重庆市三等奖：宋治桥",
+      "en": "Third Prize, Chongqing Division, China Undergraduate Mathematical Contest in Modeling — Zhiqiao Song"
+    },
+    {
+      "year": "2025",
+      "level": "graduate",
+      "zh": "第二十二届中国研究生数学建模竞赛三等奖：刘荣华",
+      "en": "Third Prize, 22nd China Graduate Mathematical Contest in Modeling — Ronghua Liu"
+    },
+    {
+      "year": "2025",
+      "level": "undergraduate",
+      "zh": "全国大学生数学建模竞赛重庆市二等奖：杨弘毅、岳之旭、罗佳欣",
+      "en": "Second Prize, Chongqing Division, China Undergraduate Mathematical Contest in Modeling — Hongyi Yang, Zhixu Yue, and Jiaxin Luo"
+    },
+    {
+      "year": "2025",
+      "level": "undergraduate",
+      "zh": "中国大学生计算机设计大赛重庆市级赛三等奖：焦宇彤、岳晴天、毕雅莉、韩沛霖、车恩羽",
+      "en": "Third Prize, Chongqing Division, Chinese Collegiate Computing Competition — Yutong Jiao, Qingtian Yue, Yali Bi, Peilin Han, and Enyu Che"
+    },
+    {
+      "year": "2025",
+      "level": "undergraduate",
+      "zh": "美国大学生数学建模竞赛H奖：毕雅莉、车恩羽、唐馨悦",
+      "en": "Honorable Mention, Mathematical Contest in Modeling (MCM) — Yali Bi, Enyu Che, and Xinyue Tang"
+    },
+    {
+      "year": "2024",
+      "level": "undergraduate",
+      "zh": "美国大学生数学建模竞赛H奖：毕雅莉、盛明睿、唐馨悦",
+      "en": "Honorable Mention, Mathematical Contest in Modeling (MCM) — Yali Bi, Mingrui Sheng, and Xinyue Tang"
+    },
+    {
+      "year": "2026",
+      "level": "thesis",
+      "zh": "重庆市优秀本科毕业论文：车恩羽",
+      "en": "Chongqing Outstanding Undergraduate Thesis Award — Enyu Che"
+    },
+    {
+      "year": "2026",
+      "level": "thesis",
+      "zh": "西南大学优秀本科毕业论文：吴进奥、毕雅莉",
+      "en": "Southwest University Outstanding Undergraduate Thesis Award — Jin’ao Wu and Yali Bi"
+    },
+    {
+      "year": "2025",
+      "level": "thesis",
+      "zh": "重庆市优秀本科毕业论文：李宇翔",
+      "en": "Chongqing Outstanding Undergraduate Thesis Award — Yuxiang Li"
+    },
+    {
+      "year": "2025",
+      "level": "thesis",
+      "zh": "西南大学优秀本科毕业论文一等奖：李宇翔",
+      "en": "First Prize, Southwest University Outstanding Undergraduate Thesis Award — Yuxiang Li"
+    },
+    {
+      "year": "2025",
+      "level": "thesis",
+      "zh": "西南大学优秀本科毕业论文二等奖：陈怡楠",
+      "en": "Second Prize, Southwest University Outstanding Undergraduate Thesis Award — Yinan Chen"
+    },
+    {
+      "year": "2024",
+      "level": "thesis",
+      "zh": "西南大学优秀本科毕业论文三等奖：张平顺",
+      "en": "Third Prize, Southwest University Outstanding Undergraduate Thesis Award — Pingshun Zhang"
+    },
+    {
+      "year": "2025、2026",
+      "level": "personal",
+      "zh": "重庆市优秀本科毕业论文指导教师",
+      "en": "Outstanding Undergraduate Thesis Advisor, Chongqing"
+    },
+    {
+      "year": "2024、2025、2026",
+      "level": "personal",
+      "zh": "西南大学优秀本科生毕业论文指导教师",
+      "en": "Outstanding Undergraduate Thesis Advisor, Southwest University"
+    },
+    {
+      "year": "2025–2026",
+      "level": "personal",
+      "zh": "西南大学实习优秀指导教师",
+      "en": "Outstanding Internship Supervisor, Southwest University"
+    },
+    {
+      "year": "2024–2026",
+      "level": "personal",
+      "zh": "西南大学师德先进个人",
+      "en": "Award for Excellence in Teaching Ethics, Southwest University"
+    },
+    {
+      "year": "2023",
+      "level": "personal",
+      "zh": "西南大学优秀本科生班主任",
+      "en": "Outstanding Undergraduate Class Advisor, Southwest University"
+    },
+    {
+      "year": "2025",
+      "level": "personal",
+      "zh": "西南大学计算机与信息科学学院优秀学业导师",
+      "en": "Outstanding Academic Mentor, College of Computer and Information Science, Southwest University"
+    },
+    {
+      "year": "2024",
+      "level": "personal",
+      "zh": "西南大学计算机与信息科学学院优秀班主任",
+      "en": "Outstanding Class Advisor, College of Computer and Information Science, Southwest University"
+    }
+  ]
+}

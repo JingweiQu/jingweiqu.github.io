@@ -1,0 +1,525 @@
+[
+  {
+    "title": "LabelWorld: World-Model-Guided Residual Policy for Dynamic AR Label Placement",
+    "year": 2027,
+    "venue": "VR",
+    "type": "conference",
+    "ccf": "A",
+    "th": "A",
+    "authors": {
+      "zh": "付胜文<sup>†</sup>（2024 级）, 蒋雨芯<sup>†</sup>（2024 级）, 秦子渐<sup>†</sup>（2024 级）, 凌海滨, <b>瞿经纬</b><sup>*</sup>",
+      "en": "Shengwen Fu<sup>†</sup>&nbsp;(2024), Yuxin Jiang<sup>†</sup>&nbsp;(2024), Zijian Qin<sup>†</sup>&nbsp;(2024), Haibin Ling, and <b>Jingwei Qu</b><sup>*</sup>"
+    },
+    "venueFull": "IEEE Conference on Virtual Reality and 3D User Interfaces",
+    "id": "VR-2027",
+    "figure": "publication/images/VR-2027/VR-2027.jpg",
+    "thumb": "assets/thumb/VR-2027.webp",
+    "links": {},
+    "conditional": true
+  },
+  {
+    "title": "Style- and Structure-Aware Vertebral Landmark Detection under Implant-Induced Domain Shift",
+    "year": 2026,
+    "venue": "SMC",
+    "type": "conference",
+    "ccf": "C",
+    "th": null,
+    "authors": {
+      "zh": "姚智豪, <b>瞿经纬</b><sup>*</sup>, 王聪宇, Ronggang Chen, 蔡志刚, 廖剑伟, 刘新宇",
+      "en": "Zhihao Yao, <b>Jingwei Qu</b><sup>*</sup>, Congyu Wang, Ronggang Chen, Zhigang Cai, Jianwei Liao and Xinyu Liu"
+    },
+    "venueFull": "IEEE International Conference on Systems, Man, and Cybernetics",
+    "id": "SMC-2026-a",
+    "figure": "publication/images/SMC-2026-a/SMC-2026-a.jpg",
+    "thumb": "assets/thumb/SMC-2026-a.webp",
+    "links": {
+      "PDF": "publication/SMC-2026a.pdf"
+    }
+  },
+  {
+    "title": "RERC-DETR: A Real-Time Lightweight Transformer with Logical Distillation for Classroom Behavior Recognition",
+    "year": 2026,
+    "venue": "SMC",
+    "type": "conference",
+    "ccf": "C",
+    "th": null,
+    "authors": {
+      "zh": "汪星洪, 陶丽, 王英, Yonghou He, 姜飞, <b>瞿经纬</b>, 杨照芳",
+      "en": "Xinghong Wang, Li Tao, Ying Wang, Yonghou He, Fei Jiang, <b>Jingwei Qu</b>, and Zhaofang Yang"
+    },
+    "venueFull": "IEEE International Conference on Systems, Man, and Cybernetics",
+    "id": "SMC-2026-b",
+    "figure": "publication/images/SMC-2026-b/SMC-2026-b.png",
+    "thumb": "assets/thumb/SMC-2026-b.webp",
+    "links": {
+      "PDF": "publication/SMC-2026b.pdf"
+    }
+  },
+  {
+    "title": "ProWhistress: An Enhanced Dual-Stream Transcription Architecture for Prosody-Aware Sentence Stress Detection",
+    "year": 2026,
+    "venue": "Interspeech",
+    "type": "conference",
+    "ccf": "B",
+    "th": null,
+    "authors": {
+      "zh": "古胡建, 陶丽, 姜飞, 王英, <b>瞿经纬</b>, 杨照芳",
+      "en": "Hujian Gu, Li Tao, Fei Jiang, Ying Wang, <b>Jingwei Qu</b> and Zhaofang Yang"
+    },
+    "venueFull": "Conference of the International Speech Communication Association",
+    "id": "Interspeech-2026",
+    "figure": "publication/images/Interspeech-2026/Interspeech-2026.png",
+    "thumb": "assets/thumb/Interspeech-2026.webp",
+    "links": {
+      "PDF": "publication/Interspeech-2026.pdf"
+    }
+  },
+  {
+    "title": "Relation-Aware Graph Learning with Mixture-of-Experts Prediction for Cognitive Diagnosis",
+    "year": 2026,
+    "venue": "IJCAI",
+    "type": "conference",
+    "ccf": "B",
+    "th": "B",
+    "authors": {
+      "zh": "<b>瞿经纬</b>, 张铭泽, 张平顺, 陶丽, 王英, 杨照芳, 凌海滨",
+      "en": "<b>Jingwei Qu</b>, Mingze Zhang, Pingshun Zhang, Li Tao, Ying Wang, Zhaofang Yang, and Haibin Ling"
+    },
+    "venueFull": "International Joint Conference on Artificial Intelligence",
+    "id": "IJCAI-2026",
+    "figure": "publication/images/IJCAI-2026/IJCAI-2026.jpg",
+    "thumb": "assets/thumb/IJCAI-2026.webp",
+    "links": {
+      "PDF": "publication/IJCAI-2026.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/RMCD",
+      "Project": "project/RMCD/index.html"
+    }
+  },
+  {
+    "title": "Text Recovery Attacks and Defenses on Physical Envelopes",
+    "year": 2026,
+    "venue": "ICMR",
+    "type": "conference",
+    "ccf": "B",
+    "th": "B",
+    "authors": {
+      "zh": "陶泳霏, 张毅, 廖润泽, <b>瞿经纬</b>, 黄兵姚",
+      "en": "Yongfei Tao, Yi Zhang, Runze Liao, <b>Jingwei Qu</b>, and Bingyao Huang"
+    },
+    "venueFull": "ACM SIGMM International Conference on Multimedia Retrieval",
+    "id": "ICMR-2026",
+    "figure": "publication/images/ICMR-2026/ICMR-2026.png",
+    "thumb": "assets/thumb/ICMR-2026.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1145/3805622.3810850"
+    }
+  },
+  {
+    "title": "DS-HGCN: A Dual-Stream Hypergraph Convolutional Network for Predicting Student Engagement via Social Contagion",
+    "year": 2026,
+    "venue": "MMM",
+    "type": "conference",
+    "ccf": "C",
+    "th": null,
+    "authors": {
+      "zh": "樊子扬, 陶丽, 王艺, <b>瞿经纬</b>, 王英, 姜飞",
+      "en": "Ziyang Fan, Li Tao, Yi Wang, <b>Jingwei Qu</b>, Ying Wang, and Fei Jiang"
+    },
+    "venueFull": "International Conference on Multimedia Modeling",
+    "id": "MMM-2026",
+    "figure": "publication/images/MMM-2026/MMM-2026.png",
+    "thumb": "assets/thumb/MMM-2026.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1007/978-981-95-6950-2_2"
+    }
+  },
+  {
+    "title": "Mixture of Cluster-guided Experts for Retrieval-Augmented Label Placement",
+    "year": 2025,
+    "venue": "TVCG",
+    "type": "journal",
+    "ccf": "A",
+    "th": "A",
+    "authors": {
+      "zh": "张平顺, 车恩羽<sup>†</sup>（2022 级）, 陈怡楠<sup>†</sup>（2021 级）, 黄兵姚, 凌海滨, <b>瞿经纬</b><sup>*</sup>",
+      "en": "Pingshun Zhang, Enyu Che<sup>†</sup>&nbsp;(2022), Yinan Chen<sup>†</sup>&nbsp;(2021), Bingyao Huang, Haibin Ling, and <b>Jingwei Qu</b><sup>*</sup>"
+    },
+    "venueFull": "IEEE Transactions on Visualization and Computer Graphics",
+    "id": "VIS-2025",
+    "figure": "publication/images/VIS-2025/VIS-2025.jpg",
+    "thumb": "assets/thumb/VIS-2025.webp",
+    "links": {
+      "PDF": "publication/VIS-2025.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/LPCE",
+      "Project": "project/LPCE/index.html"
+    },
+    "conference": {
+      "venueFull": "IEEE Visualization Conference",
+      "venue": "IEEE VIS",
+      "ccf": "A",
+      "th": "A"
+    }
+  },
+  {
+    "title": "MAD-paint: Mask-Aware Diffusion Sampling for Image Inpainting",
+    "year": 2025,
+    "venue": "ICMR",
+    "type": "conference",
+    "ccf": "B",
+    "th": "B",
+    "authors": {
+      "zh": "蒋士鹏, <b>瞿经纬</b>, 黄兵姚",
+      "en": "Shipeng Jiang, <b>Jingwei Qu</b>, and Bingyao Huang"
+    },
+    "venueFull": "ACM SIGMM International Conference on Multimedia Retrieval",
+    "id": "ICMR-2025",
+    "figure": "publication/images/ICMR-2025/ICMR-2025.jpg",
+    "thumb": "assets/thumb/ICMR-2025.webp",
+    "links": {
+      "PDF": "publication/ICMR-2025.pdf"
+    }
+  },
+  {
+    "title": "Multi-Prototype-based Embedding Refinement for Medical Image Segmentation",
+    "year": 2025,
+    "venue": "ICASSP",
+    "type": "conference",
+    "ccf": "B",
+    "th": "B",
+    "authors": {
+      "zh": "毕雅莉<sup>†</sup>（2022 级）, 车恩羽<sup>†</sup>（2022 级）, 陈怡楠<sup>†</sup>（2021 级）, 何垣鹏, <b>瞿经纬</b><sup>*</sup>",
+      "en": "Yali Bi<sup>†</sup>&nbsp;(2022), Enyu Che<sup>†</sup>&nbsp;(2022), Yinan Chen<sup>†</sup>&nbsp;(2021), Yuanpeng He, and <b>Jingwei Qu</b><sup>*</sup>"
+    },
+    "venueFull": "IEEE International Conference on Acoustics, Speech and Signal Processing",
+    "id": "ICASSP-2025",
+    "figure": "publication/images/ICASSP-2025/ICASSP-2025.jpg",
+    "thumb": "assets/thumb/ICASSP-2025.webp",
+    "links": {
+      "PDF": "publication/ICASSP-2025.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/MPER",
+      "Project": "project/MPER/index.html"
+    }
+  },
+  {
+    "title": "Graph Transformer for Label Placement",
+    "year": 2024,
+    "venue": "TVCG",
+    "type": "journal",
+    "ccf": "A",
+    "th": "A",
+    "authors": {
+      "zh": "<b>瞿经纬</b>, 张平顺<sup>†</sup>（2020 级）, 车恩羽<sup>†</sup>（2022 级）, 陈怡楠, 凌海滨",
+      "en": "<b>Jingwei Qu</b>, Pingshun Zhang<sup>†</sup>&nbsp;(2020), Enyu Che<sup>†</sup>&nbsp;(2022), Yinan Chen, and Haibin Ling"
+    },
+    "venueFull": "IEEE Transactions on Visualization and Computer Graphics",
+    "id": "VIS-2024",
+    "figure": "publication/images/VIS-2024/VIS-2024.jpg",
+    "thumb": "assets/thumb/VIS-2024.webp",
+    "links": {
+      "PDF": "publication/VIS-2024.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/LPGT",
+      "Project": "project/LPGT/index.html"
+    },
+    "conference": {
+      "venueFull": "IEEE Visualization Conference",
+      "venue": "IEEE VIS",
+      "ccf": "A",
+      "th": "A"
+    }
+  },
+  {
+    "title": "Multi-granularity Correlation Refinement for Semantic Correspondence",
+    "year": 2024,
+    "venue": "ICME",
+    "type": "conference",
+    "ccf": "B",
+    "th": null,
+    "authors": {
+      "zh": "梁振, 车恩羽<sup>†</sup>（2022 级）, 肖国强, <b>瞿经纬</b><sup>*</sup>",
+      "en": "Zhen Liang, Enyu Che<sup>†</sup>&nbsp;(2022), Guoqiang Xiao, and <b>Jingwei Qu</b><sup>*</sup>"
+    },
+    "venueFull": "IEEE International Conference on Multimedia & Expo",
+    "id": "ICME-2024",
+    "figure": "publication/images/ICME-2024/ICME-2024.jpg",
+    "thumb": "assets/thumb/ICME-2024.webp",
+    "links": {
+      "PDF": "publication/ICME-2024.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/MIAM",
+      "Project": "project/MIAM/index.html"
+    }
+  },
+  {
+    "title": "Adaptive Edge Attention for Graph Matching with Outliers",
+    "year": 2021,
+    "venue": "IJCAI",
+    "type": "conference",
+    "ccf": "A",
+    "th": "B",
+    "authors": {
+      "zh": "<b>瞿经纬</b>, 凌海滨, 张晨睿, 吕肖庆, 汤帜",
+      "en": "<b>Jingwei Qu</b>, Haibin Ling, Chenrui Zhang, Xiaoqing Lyu, and Zhi Tang"
+    },
+    "venueFull": "International Joint Conference on Artificial Intelligence",
+    "id": "IJCAI-2021",
+    "figure": "publication/images/IJCAI-2021/IJCAI-2021.jpg",
+    "thumb": "assets/thumb/IJCAI-2021.webp",
+    "links": {
+      "PDF": "publication/IJCAI-2021.pdf",
+      "Code": "https://github.com/swu-qjw-lab/code/tree/main/EAGM",
+      "Project": "project/EAGM/index.html"
+    }
+  },
+  {
+    "title": "Understanding Multivariate Drug-Target-Disease Interdependence via Event-Graph",
+    "year": 2021,
+    "venue": "BIBM",
+    "type": "conference",
+    "ccf": "B",
+    "th": null,
+    "authors": {
+      "zh": "<b>瞿经纬</b>, 王蓓, 李志勋, 吕肖庆, 汤帜",
+      "en": "<b>Jingwei Qu</b>, Bei Wang, Zhixun Li, Xiaoqing Lyu, and Zhi Tang"
+    },
+    "venueFull": "IEEE International Conference on Bioinformatics and Biomedicine",
+    "id": "BIBM-2021-a",
+    "figure": "publication/images/BIBM-2021-a/BIBM-2021-a.png",
+    "thumb": "assets/thumb/BIBM-2021-a.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1109/BIBM52615.2021.9669683"
+    }
+  },
+  {
+    "title": "Doc-To-Doc Recommender For Medical Literature With Similarity Of Molecule Graphs",
+    "year": 2021,
+    "venue": "BIBM",
+    "type": "conference",
+    "ccf": "B",
+    "th": null,
+    "authors": {
+      "zh": "<b>瞿经纬</b>, 景志轩, 李翔斌, 于洋, 吕肖庆",
+      "en": "<b>Jingwei Qu</b>, Zhixuan Jing, Xiangbin Li, Yang Yu, and Xiaoqing Lyu"
+    },
+    "venueFull": "IEEE International Conference on Bioinformatics and Biomedicine",
+    "id": "BIBM-2021-b",
+    "figure": "publication/images/BIBM-2021-b/BIBM-2021-b.png",
+    "thumb": "assets/thumb/BIBM-2021-b.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1109/BIBM52615.2021.9735184"
+    }
+  },
+  {
+    "title": "Attention-enhanced Graph Cross-convolution for Protein-Ligand Binding Affinity Prediction",
+    "year": 2021,
+    "venue": "BIBM",
+    "type": "conference",
+    "ccf": "B",
+    "th": null,
+    "authors": {
+      "zh": "冯贤兵<sup>‡</sup>, <b>瞿经纬</b><sup>‡</sup>, 王天乐, 王蓓, 吕肖庆, 汤帜",
+      "en": "Xianbing Feng<sup>‡</sup>, <b>Jingwei Qu</b><sup>‡</sup>, Tianle Wang, Bei Wang, Xiaoqing Lyu, and Zhi Tang"
+    },
+    "venueFull": "IEEE International Conference on Bioinformatics and Biomedicine",
+    "id": "BIBM-2021-c",
+    "figure": "publication/images/BIBM-2021-c/BIBM-2021-c.png",
+    "thumb": "assets/thumb/BIBM-2021-c.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1109/BIBM52615.2021.9669341"
+    }
+  },
+  {
+    "title": "A Retrieval System of Medicine Molecules Based on Graph Similarity",
+    "year": 2019,
+    "venue": "MMUL",
+    "type": "journal",
+    "ccf": null,
+    "th": null,
+    "authors": {
+      "zh": "<b>瞿经纬</b>, 吕肖庆, 张承萃, 孙鹏晖, 李昕, 王蓓, 汤帜",
+      "en": "<b>Jingwei Qu</b>, Xiaoqing Lyu, Chengcui Zhang, Penghui Sun, Xin Li, Bei Wang, and Zhi Tang"
+    },
+    "venueFull": "IEEE MultiMedia",
+    "id": "Multimedia-2019",
+    "figure": "publication/images/Multimedia-2019/Multimedia-2019.jpg",
+    "thumb": "assets/thumb/Multimedia-2019.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1109/MMUL.2019.2902092"
+    }
+  },
+  {
+    "title": "GNDD: A Graph Neural Network-Based Method for Drug-Disease Association Prediction",
+    "year": 2019,
+    "venue": "BIBM",
+    "type": "conference",
+    "ccf": "B",
+    "th": null,
+    "authors": {
+      "zh": "王蓓, 吕肖庆, <b>瞿经纬</b>, 孙浩文, 潘泽华, 汤帜",
+      "en": "Bei Wang, Xiaoqing Lyu, <b>Jingwei Qu</b>, Haowen Sun, Zehua Pan, and Zhi Tang"
+    },
+    "venueFull": "IEEE International Conference on Bioinformatics and Biomedicine",
+    "pages": "1253–1255",
+    "id": "BIBM-2019",
+    "figure": "publication/images/BIBM-2019/BIBM-2019.png",
+    "thumb": "assets/thumb/BIBM-2019.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1109/BIBM47256.2019.8983257"
+    }
+  },
+  {
+    "title": "PharmKi: A Retrieval System of Chemical Structural Formula Based on Graph Similarity",
+    "year": 2018,
+    "venue": "MIPR",
+    "type": "conference",
+    "ccf": null,
+    "th": null,
+    "authors": {
+      "zh": "<b>瞿经纬</b>, 吕肖庆, 张承萃, 孙鹏晖, 王蓓, 汤帜",
+      "en": "<b>Jingwei Qu</b>, Xiaoqing Lyu, Chengcui Zhang, Penghui Sun, Bei Wang, and Zhi Tang"
+    },
+    "venueFull": "IEEE Conference on Multimedia Information Processing and Retrieval",
+    "id": "MIPR-2018",
+    "figure": "publication/images/MIPR-2018/MIPR-2018.jpg",
+    "thumb": "assets/thumb/MIPR-2018.webp",
+    "links": {
+      "PDF": "publication/MIPR-2018.pdf"
+    }
+  },
+  {
+    "title": "A Free-sketch Recognition Method for Chemical Structural Formula",
+    "year": 2018,
+    "venue": "DAS",
+    "type": "conference",
+    "ccf": null,
+    "th": null,
+    "authors": {
+      "zh": "孙鹏晖, Yan Chen, 吕肖庆, 王蓓, <b>瞿经纬</b>, 汤帜",
+      "en": "Penghui Sun, Yan Chen, Xiaoqing Lyu, Bei Wang, <b>Jingwei Qu</b>, and Zhi Tang"
+    },
+    "venueFull": "IAPR International Workshop on Document Analysis Systems",
+    "pages": "157–162",
+    "id": "DAS-2018",
+    "figure": "publication/images/DAS-2018/DAS-2018.png",
+    "thumb": "assets/thumb/DAS-2018.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1109/DAS.2018.28"
+    }
+  },
+  {
+    "title": "Improving PGF Retrieval Effectiveness with Active Learning",
+    "year": 2016,
+    "venue": "ICPR",
+    "type": "conference",
+    "ccf": "C",
+    "th": "B",
+    "authors": {
+      "zh": "<b>瞿经纬</b>, 吕肖庆, 符松平, 汤帜",
+      "en": "<b>Jingwei Qu</b>, Xiaoqing Lyu, Songping Fu, and Zhi Tang"
+    },
+    "venueFull": "International Conference on Pattern Recognition",
+    "id": "ICPR-2016",
+    "figure": "publication/images/ICPR-2016/ICPR-2016.jpg",
+    "thumb": "assets/thumb/ICPR-2016.webp",
+    "links": {
+      "PDF": "publication/ICPR-2016.pdf"
+    }
+  },
+  {
+    "title": "Analysis of Stroke Intersection for Overlapping PGF Elements",
+    "year": 2016,
+    "venue": "DAS",
+    "type": "conference",
+    "ccf": null,
+    "th": null,
+    "authors": {
+      "zh": "Yan Chen, 吕肖庆, <b>瞿经纬</b>, 汤帜",
+      "en": "Yan Chen, Xiaoqing Lu, <b>Jingwei Qu</b>, and Zhi Tang"
+    },
+    "venueFull": "IAPR International Workshop on Document Analysis Systems",
+    "pages": "245–250",
+    "id": "DAS-2016",
+    "figure": "publication/images/DAS-2016/DAS-2016.png",
+    "thumb": "assets/thumb/DAS-2016.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1109/DAS.2016.11"
+    }
+  },
+  {
+    "title": "A Diagram Retrieval Method with Multi-label Learning",
+    "year": 2015,
+    "venue": "DRR",
+    "type": "conference",
+    "ccf": null,
+    "th": null,
+    "authors": {
+      "zh": "符松平, 吕肖庆, 刘璐, <b>瞿经纬</b>, 汤帜",
+      "en": "Songping Fu, Xiaoqing Lu, Lu Liu, <b>Jingwei Qu</b>, and Zhi Tang"
+    },
+    "venueFull": "Document Recognition and Retrieval",
+    "pages": "94020N",
+    "id": "DRR-2015",
+    "figure": "publication/images/DRR-2015/DRR-2015.png",
+    "thumb": "assets/thumb/DRR-2015.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1117/12.2075848"
+    }
+  },
+  {
+    "title": "A Method of Density Analysis for Chinese Characters",
+    "year": 2014,
+    "venue": "NLPCC",
+    "type": "conference",
+    "ccf": null,
+    "th": null,
+    "authors": {
+      "zh": "<b>瞿经纬</b>, 吕肖庆, 刘璐, 汤帜, 王勇涛",
+      "en": "<b>Jingwei Qu</b>, Xiaoqing Lyu, Lu Liu, Zhi Tang, and Yongtao Wang"
+    },
+    "venueFull": "CCF International Conference on Natural Language Processing and Chinese Computing",
+    "id": "NLPCC-2014",
+    "figure": "publication/images/NLPCC-2014/NLPCC-2014.png",
+    "thumb": "assets/thumb/NLPCC-2014.webp",
+    "links": {
+      "PDF": "publication/NLPCC-2014.pdf"
+    }
+  },
+  {
+    "title": "Plane Geometry Figure Retrieval based on Bilayer Geometric Attributed Graph Matching",
+    "year": 2014,
+    "venue": "ICPR",
+    "type": "conference",
+    "ccf": "C",
+    "th": "B",
+    "authors": {
+      "zh": "刘璐, 吕肖庆, 符松平, <b>瞿经纬</b>, 高良才, 汤帜",
+      "en": "Lu Liu, Xiaoqing Lu, Songping Fu, <b>Jingwei Qu</b>, Liangcai Gao, and Zhi Tang"
+    },
+    "venueFull": "International Conference on Pattern Recognition",
+    "pages": "309–314",
+    "id": "ICPR-2014",
+    "figure": "publication/images/ICPR-2014/ICPR-2014.png",
+    "thumb": "assets/thumb/ICPR-2014.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1109/ICPR.2014.62"
+    }
+  },
+  {
+    "title": "Plane Geometry Figure Retrieval with Bag of Shapes",
+    "year": 2014,
+    "venue": "DAS",
+    "type": "conference",
+    "ccf": null,
+    "th": null,
+    "authors": {
+      "zh": "刘璐, 吕肖庆, 李克强, <b>瞿经纬</b>, 高良才, 汤帜",
+      "en": "Lu Liu, Xiaoqing Lu, Keqiang Li, <b>Jingwei Qu</b>, Liangcai Gao, and Zhi Tang"
+    },
+    "venueFull": "IAPR International Workshop on Document Analysis Systems",
+    "pages": "1–5",
+    "id": "DAS-2014",
+    "figure": "publication/images/DAS-2014/DAS-2014.png",
+    "thumb": "assets/thumb/DAS-2014.webp",
+    "links": {
+      "Paper": "https://doi.org/10.1109/DAS.2014.53"
+    }
+  }
+]

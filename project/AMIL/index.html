@@ -1,114 +1,51 @@
-<!DOCTYPE HTML>
-<!--
-	Miniport by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
+<!doctype html>
 <html lang="en">
-	<head>
-		<title>SWU-AMIL</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="../../assets/css/main.css" />
-		<link rel="apple-touch-icon" href="../../images/swu.jpeg" />
-		<link rel="icon" href="../../images/swu.ico" type="image/x-icon">
-    	<link rel="shortcut icon" href="../../images/swu.ico" type="image/x-icon">
-	</head>
-	<body class="is-preload">
-
-		<!-- Nav -->
-			<nav id="nav">
-				<ul class="container">
-					<li><a href="../../index.html">Home</a></li>
-					<li><a href="../../publication.html">Selected Publications</a></li>
-					<li><a class="active" href="../../project.html">Projects</a></li>
-					<li><a href="../../teaching.html">Teaching</a></li>
-					<li><a href="../../service.html">Professional Activities</a></li>
-				</ul>
-			</nav>
-
-		<!-- Home -->
-			<article id="top" class="wrapper style1">
-				<div class="container">
-					<h1 class="project_name">SWU-AMIL Dataset</h1>
-                    <p style="text-align: center">
-						Southwest University
-						<br>
-						[<a href="https://higa.teracloud.jp/share/11e16e39781d2703" target="_blank">v1.0</a>] &nbsp; &nbsp;
-						[<a href="https://higa.teracloud.jp/share/11e166714db7d0e6" target="_blank">v2.0</a>]
-					</p>
-                    <hr>
-					<p>
-                        The <b>Appliance Manual Illustration Labels (AMIL)</b> dataset contains high-quality label
-						layouts of illustrations from household appliance manuals. For each illustration, useful label
-						placement information is extracted, including appliance category, label texts, label boxes,
-						anchors, and leader lines. The AMIL dataset contains 869 label layouts across 11 appliance
-						categories, including "air conditioner", "dishwasher", "disinfection cabinet", "fridge",
-						"gas stove", "oven", "panel", "remote", "washer", "water heater", and "water purifier". These
-						layouts are split into <b>695 / 174 samples for training and testing</b>, respectively.
-						On average, each sample contains 9.0 labels, ranging from 1 to 27. In addition, the dataset
-						offers a relatively balanced distribution between samples with fewer than 10 labels
-						(529 samples) and those with 10 or more (340 samples), with a ratio of 1.56:1. Typically, each
-						label is associated with an anchor, but multiple instances of an element each have their own
-						anchor. In the AMIL dataset, 605 samples feature labels each with a single anchor, while the
-						remaining 264 samples include at least one label with multiple anchors, resulting in a ratio of
-						2.29:1.
-					</p>
-					<hr>
-
-					<h1 class="project_item">An illustration with its annotations</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="../LPGT/image/sample.jpg" width="50%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Five label layout styles. (a)-(e): 1-sided, 2-sided, 3-sided, 4-sided, and contour styles</h1>
-					<span class="image project" style="margin-left: auto;margin-right: auto">
-						<img src="../LPCE/image/style.jpg" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Data statistics of the AMIL dataset</h1>
-					<span style="margin-left: auto;margin-right: auto">
-						<img src="../LPGT/image/dataset.png" width="50%" style="margin: auto; display: block" alt=""/>
-						<br>
-						<img src="image/dataset.jpg" width="50%" style="margin: auto; display: block" alt=""/>
-					</span>
-					<hr>
-
-					<h1 class="project_item">Reference</h1>
-					<table>
-						<tr>
-							<td>
-								<code>
-								@article{qu2025graph, <br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; title={Graph Transformer for Label Placement},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; author={Qu, Jingwei and Zhang, Pingshun and Che, Enyu and Chen, Yinan and Ling, Haibin},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; journal={IEEE Transactions on Visualization and Computer Graphics},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; volume={31},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; number={1},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pages={1257-1267},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; year={2025},<br>
-									&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; doi={10.1109/TVCG.2024.3456141}<br>
-								}
-								</code>
-							</td>
-						</tr>
-					</table>
-					<hr>
-					<footer>
-						<b>Contact:</b> If you have any questions, please contact Jingwei Qu at qujingwei@swu.edu.cn.
-					</footer>
-					<hr style="margin-bottom: 0">
-				</div>
-			</article>
-
-	<!-- Scripts -->
-			<script src="../../assets/js/jquery.min.js"></script>
-			<script src="../../assets/js/jquery.scrolly.min.js"></script>
-			<script src="../../assets/js/browser.min.js"></script>
-			<script src="../../assets/js/breakpoints.min.js"></script>
-			<script src="../../assets/js/util.js"></script>
-			<script src="../../assets/js/main.js"></script>
-	</body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SWU-AMIL Dataset | Jingwei Qu · Southwest University</title>
+<meta name="description" content="SWU-AMIL Dataset | Jingwei Qu · Southwest University">
+<link rel="alternate" hreflang="zh-CN" href="../../ch/project/AMIL/index.html">
+<link rel="icon" href="../../images/swu.ico">
+<link rel="apple-touch-icon" href="../../images/swu.png">
+<link rel="stylesheet" href="../../assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="../../assets/site.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast" id="top">
+ <div class="wrap bar">
+  <a class="brand" href="../../index.html"><img src="../../images/seal.png" width="43" height="43" alt=""><span>Southwest University</span></a>
+  <nav id="primary" aria-label="Main navigation"><a href="../../index.html">Home</a>
+<a href="../../publication.html">Publications</a>
+<a href="../../project.html" aria-current="page">Research</a>
+<a href="../../funding.html">Grants</a>
+<a href="../../teaching.html">Teaching</a>
+<a href="../../award.html">Awards</a>
+<a href="../../student.html">Students</a>
+</nav>
+  <a class="language" href="../../ch/project/AMIL/index.html" lang="zh-CN" hreflang="zh-CN" aria-label="切换到中文"><svg class="ico i-globe" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M2.5 12h19"/></svg>中文</a>
+  <button class="menu" type="button" aria-controls="primary" aria-expanded="false" aria-label="Navigation menu"><svg class="ico i-menu" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+ </div>
+</header>
+<main id="main"><article class="wrap detail"><header class="paperhead">
+    <div class="eyebrow"><a href="../../project.html">Research</a> <span> / </span> SWU-AMIL</div>
+    <h1>SWU-AMIL Dataset</h1><div class="authors"><p>Southwest University</p></div><div class="resources"><a href="https://higa.teracloud.jp/share/11e16e39781d2703" target="_blank" rel="noopener"><svg class="ico i-link" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 13.5a4.5 4.5 0 0 0 6.4-.2l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.8 1.8M13.5 10.5a4.5 4.5 0 0 0-6.4.2l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.8-1.8"/></svg>v1.0</a><a href="https://higa.teracloud.jp/share/11e166714db7d0e6" target="_blank" rel="noopener"><svg class="ico i-link" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 13.5a4.5 4.5 0 0 0 6.4-.2l3-3a4.5 4.5 0 0 0-6.4-6.4l-1.8 1.8M13.5 10.5a4.5 4.5 0 0 0-6.4.2l-3 3a4.5 4.5 0 0 0 6.4 6.4l1.8-1.8"/></svg>v2.0</a></div></header><p class="summary">The <b>Appliance Manual Illustration Labels (AMIL)</b> dataset contains high-quality label layouts of illustrations from household appliance manuals. For each illustration, useful label placement information is extracted, including appliance category, label texts, label boxes, anchors, and leader lines. The AMIL dataset contains 869 label layouts across 11 appliance categories, including "air conditioner", "dishwasher", "disinfection cabinet", "fridge", "gas stove", "oven", "panel", "remote", "washer", "water heater", and "water purifier". These layouts are split into <b>695 / 174 samples for training and testing</b>, respectively. On average, each sample contains 9.0 labels, ranging from 1 to 27. In addition, the dataset offers a relatively balanced distribution between samples with fewer than 10 labels (529 samples) and those with 10 or more (340 samples), with a ratio of 1.56:1. Typically, each label is associated with an anchor, but multiple instances of an element each have their own anchor. In the AMIL dataset, 605 samples feature labels each with a single anchor, while the remaining 264 samples include at least one label with multiple anchors, resulting in a ratio of 2.29:1.</p><h2 id="section-1">An illustration with its annotations</h2><a class="visual" href="../../project/LPGT/image/sample.jpg" data-zoom aria-label="Enlarge An illustration with its annotations" style="--w:50%" id="figure-1"><img width="924" height="461" src="../../project/LPGT/image/sample.jpg" alt="An illustration with its annotations" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-3">Five label layout styles. (a)-(e): 1-sided, 2-sided, 3-sided, 4-sided, and contour styles</h2><a class="visual" href="../../project/LPCE/image/style.jpg" data-zoom aria-label="Enlarge Five label layout styles. (a)-(e): 1-sided, 2-sided, 3-sided, 4-sided, and contour styles" style="--w:100%" id="figure-2"><img width="5513" height="1152" src="../../project/LPCE/image/style.jpg" alt="Five label layout styles. (a)-(e): 1-sided, 2-sided, 3-sided, 4-sided, and contour styles" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-5">Data statistics of the AMIL dataset</h2><a class="visual" href="../../project/LPGT/image/dataset.png" data-zoom aria-label="Enlarge Data statistics of the AMIL dataset" style="--w:50%" id="figure-3"><img width="2271" height="1149" src="../../project/LPGT/image/dataset.png" alt="Data statistics of the AMIL dataset" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><a class="visual" href="../../project/AMIL/image/dataset.jpg" data-zoom aria-label="Enlarge Data statistics of the AMIL dataset" style="--w:50%" id="figure-4"><img width="2834" height="1458" src="../../project/AMIL/image/dataset.jpg" alt="Data statistics of the AMIL dataset" loading="lazy" decoding="async"><svg class="ico i-zoom" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.4"/><path d="m15.6 15.6 6.1 6.1M10 7v6m-3-3h6"/></svg></a><h2 id="section-8">Reference</h2><div class="bib"><button type="button" data-copy><svg class="ico i-copy" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="14" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2"/></svg><span>Copy BibTeX</span></button><pre><code>@article{qu2025graph,
+  title={Graph Transformer for Label Placement},
+  author={Qu, Jingwei and Zhang, Pingshun and Che, Enyu and Chen, Yinan and Ling, Haibin},
+  journal={IEEE Transactions on Visualization and Computer Graphics},
+  volume={31},
+  number={1},
+  pages={1257-1267},
+  year={2025},
+  doi={10.1109/TVCG.2024.3456141}
+}</code></pre></div>
+    <p class="contact">For questions, please contact Jingwei Qu. <a class="email" href="mailto:qujingwei@swu.edu.cn"><svg class="ico i-mail" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.1"/><path d="M3 6l9 7 9-7"/></svg>qujingwei@swu.edu.cn</a></p></article></main>
+<footer class="foot">
+ <div class="wrap footin"><span>© Jingwei Qu · Southwest University · All rights reserved.</span>
+ <a href="#top" data-top>Back to top</a></div>
+</footer>
+<dialog id="lightbox" aria-label="Image preview"><div class="viewer"><a target="_blank" rel="noopener">Open full image</a><button autofocus type="button" aria-label="Close"><svg class="ico i-close" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div><img alt=""></dialog>
+</body>
 </html>
