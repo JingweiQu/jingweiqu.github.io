@@ -388,12 +388,14 @@
     "cover": "project/MPER/image/architecture.jpg",
     "meta": {
       "zh": [
-        "毕雅莉<sup>1</sup> 车恩羽<sup>1</sup> 陈怡楠<sup>1</sup> 何垣鹏<sup>2</sup> <a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">瞿经纬</a><sup>1∗</sup>",
-        "<sup>1</sup>西南大学 <sup>2</sup>北京大学"
+        "毕雅莉<sup>1‡</sup> 车恩羽<sup>1‡</sup> 陈怡楠<sup>1</sup> 何垣鹏<sup>2</sup> <a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">瞿经纬</a><sup>1∗</sup>",
+        "<sup>1</sup>西南大学 <sup>2</sup>北京大学",
+        "<sup>‡</sup>共同第一作者　<sup>∗</sup>通讯作者"
       ],
       "en": [
-        "Yali Bi<sup>1</sup> Enyu Che<sup>1</sup> Yinan Chen<sup>1</sup> Yuanpeng He<sup>2</sup> <a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">Jingwei Qu</a><sup>1∗</sup>",
-        "<sup>1</sup>Southwest University <sup>2</sup>Peking University"
+        "Yali Bi<sup>1‡</sup> Enyu Che<sup>1‡</sup> Yinan Chen<sup>1</sup> Yuanpeng He<sup>2</sup> <a href=\"https://jingweiqu.github.io/\" target=\"_blank\" rel=\"noopener\">Jingwei Qu</a><sup>1∗</sup>",
+        "<sup>1</sup>Southwest University <sup>2</sup>Peking University",
+        "<sup>‡</sup>Co-first authors　<sup>∗</sup>Corresponding author"
       ]
     },
     "links": {
